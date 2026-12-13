@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "consultation",
+    "title": "Consultation",
+    "summary": "A one-to-one session to understand your needs and recommend the right next step.",
+    "description": [
+      "Every engagement starts with a clear conversation. We listen, ask the right questions and explain your options in plain language.",
+      "You leave with a written summary and a transparent quote, with no obligation to continue."
+    ],
+    "icon": "message",
+    "features": ["30–45 minute session", "Written summary", "Transparent quote"],
+    "price": "From ₹499",
+    "featured": true
+  },
+  {
+    "slug": "standard-service",
+    "title": "Standard service",
+    "summary": "Our most popular service, delivered by trained staff with quality checks at every step.",
+    "description": [
+      "Our standard service covers everything most customers need, delivered on schedule by a trained team.",
+      "We follow a simple checklist and share an update when the job is done."
+    ],
+    "icon": "wrench",
+    "image": {
+      "src": "/images/placeholder-service.webp",
+      "alt": "Team member at work",
+      "width": 1200,
+      "height": 800
+    },
+    "features": ["Trained, verified staff", "Quality checklist", "Completion report"],
+    "price": "From ₹1,499",
+    "featured": true
+  },
+  {
+    "slug": "premium-care",
+    "title": "Premium care",
+    "summary": "Priority scheduling and extended support for customers who want the very best.",
+    "description": [
+      "Premium care adds priority time slots, a dedicated coordinator and extended follow-up support.",
+      "Ideal for busy households and businesses that cannot afford delays."
+    ],
+    "icon": "sparkles",
+    "features": ["Priority scheduling", "Dedicated coordinator", "Extended follow-up"],
+    "price": "From ₹2,999",
+    "featured": true
+  },
+  {
+    "slug": "annual-plan",
+    "title": "Annual plan",
+    "summary": "Regular scheduled visits all year round at a discounted package price.",
+    "description": [
+      "Set it and forget it. We schedule regular visits through the year and remind you before each one.",
+      "Annual plans include discounted pricing and priority support."
+    ],
+    "icon": "calendar",
+    "features": ["Scheduled visits", "Reminders before each visit", "Package discount"],
+    "featured": false
+  }
+]

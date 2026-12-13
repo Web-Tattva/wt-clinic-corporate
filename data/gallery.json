@@ -1,0 +1,8 @@
+[
+  { "src": "/images/placeholder-gallery-1.webp", "alt": "Sample photo 1", "width": 1200, "height": 900, "caption": "Recent project" },
+  { "src": "/images/placeholder-gallery-2.webp", "alt": "Sample photo 2", "width": 1200, "height": 900, "caption": "Our workspace" },
+  { "src": "/images/placeholder-gallery-3.webp", "alt": "Sample photo 3", "width": 1200, "height": 900, "caption": "Team at work" },
+  { "src": "/images/placeholder-gallery-4.webp", "alt": "Sample photo 4", "width": 1200, "height": 900, "caption": "Before and after" },
+  { "src": "/images/placeholder-gallery-5.webp", "alt": "Sample photo 5", "width": 1200, "height": 900, "caption": "Happy customer" },
+  { "src": "/images/placeholder-gallery-6.webp", "alt": "Sample photo 6", "width": 1200, "height": 900, "caption": "Quality check" }
+]

@@ -1,0 +1,190 @@
+{
+  "pages": [
+    {
+      "key": "privacy",
+      "slug": "privacy-policy",
+      "title": "Privacy policy",
+      "description": "How {{business.name}} collects, uses and protects your personal information.",
+      "intro": [
+        "This privacy policy explains how {{business.legalName}} (\"{{business.name}}\", \"we\", \"us\") collects, uses and protects personal information when you visit {{url}} or contact us.",
+        "We process personal data in line with applicable Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023."
+      ],
+      "sections": [
+        {
+          "heading": "Information we collect",
+          "list": [
+            "Details you give us through the contact form, phone, email or WhatsApp, such as your name, phone number, email address and message.",
+            "Basic technical information sent by your browser, such as device type and pages visited, which our hosting provider may log for security and performance."
+          ]
+        },
+        {
+          "heading": "How we use your information",
+          "list": [
+            "To reply to your enquiry and provide the services you request.",
+            "To send appointment or service updates you have asked for.",
+            "To keep our website secure and working properly.",
+            "To meet legal, tax and accounting obligations."
+          ],
+          "paragraphs": [
+            "We do not sell your personal information. We do not send marketing messages without your consent."
+          ]
+        },
+        {
+          "heading": "Cookies and third-party content",
+          "paragraphs": [
+            "This website uses only essential storage, for example to remember that you have seen the cookie notice.",
+            "Google Maps and YouTube content loads only after you click it. When it loads, Google may set its own cookies under its own privacy policy."
+          ]
+        },
+        {
+          "heading": "Sharing your information",
+          "paragraphs": [
+            "We share personal information only with service providers who help us run our business (such as hosting, email and messaging providers), only as needed, or when required by law."
+          ]
+        },
+        {
+          "heading": "How long we keep it",
+          "paragraphs": [
+            "We keep enquiry details only for as long as needed to respond and provide services, or as required by law, and then delete them."
+          ]
+        },
+        {
+          "heading": "Your rights",
+          "paragraphs": [
+            "You can ask to access, correct or delete your personal information, or withdraw consent, by emailing {{contact.email}}. We will respond within a reasonable time."
+          ]
+        },
+        {
+          "heading": "Grievance officer",
+          "paragraphs": [
+            "For any concern about your personal data, contact {{grievance.name}} at {{grievance.email}}."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "{{business.legalName}}, {{address}}. Phone: {{contact.phone}}. Email: {{contact.email}}."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "slug": "terms-and-conditions",
+      "title": "Terms and conditions",
+      "description": "The terms that apply when you use the {{business.name}} website and services.",
+      "intro": [
+        "These terms apply to your use of {{url}} and to services provided by {{business.legalName}} (\"{{business.name}}\"). By using this website you agree to them."
+      ],
+      "sections": [
+        {
+          "heading": "Use of this website",
+          "paragraphs": [
+            "Content on this website is for general information only and may change without notice. You agree not to misuse the website or attempt to disrupt it."
+          ]
+        },
+        {
+          "heading": "Bookings and quotes",
+          "paragraphs": [
+            "Bookings are confirmed only when we confirm them by phone, WhatsApp or email. Quotes are valid for the period stated on the quote. Prices shown on the website are indicative and may change."
+          ]
+        },
+        {
+          "heading": "Payments",
+          "paragraphs": [
+            "Payment terms are shared with your quote or invoice. Applicable taxes are charged as per law."
+          ]
+        },
+        {
+          "heading": "Intellectual property",
+          "paragraphs": [
+            "Text, images and logos on this website belong to {{business.legalName}} or are used with permission. Do not copy them without written consent."
+          ]
+        },
+        {
+          "heading": "Limitation of liability",
+          "paragraphs": [
+            "To the extent permitted by law, we are not liable for indirect or consequential losses arising from use of this website."
+          ]
+        },
+        {
+          "heading": "Governing law",
+          "paragraphs": [
+            "These terms are governed by the laws of India. Courts in {{compliance.jurisdiction}} have exclusive jurisdiction."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "Questions about these terms? Email {{contact.email}} or call {{contact.phone}}."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "slug": "refund-policy",
+      "title": "Refund and cancellation policy",
+      "description": "How cancellations and refunds work at {{business.name}}.",
+      "intro": [
+        "We want you to be happy with our service. This policy explains how cancellations and refunds work."
+      ],
+      "sections": [
+        {
+          "heading": "Cancellations",
+          "paragraphs": [
+            "You can cancel or reschedule a booking free of charge by informing us in advance by phone, WhatsApp or email."
+          ]
+        },
+        {
+          "heading": "Refunds",
+          "paragraphs": [
+            "If you are not satisfied with a service, contact us within 7 days at {{contact.email}}. We will review your request and, where appropriate, redo the work or issue a full or partial refund.",
+            "Approved refunds are made to the original payment method, usually within 7 to 10 working days."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "{{business.legalName}}, {{address}}. Phone: {{contact.phone}}."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shipping",
+      "slug": "shipping-policy",
+      "title": "Shipping and delivery policy",
+      "description": "How {{business.name}} ships and delivers orders.",
+      "intro": [
+        "This policy applies to products ordered from {{business.name}}."
+      ],
+      "sections": [
+        {
+          "heading": "Delivery areas and timelines",
+          "paragraphs": [
+            "We deliver within India. Orders are usually dispatched within 2 working days and delivered within 3 to 7 working days, depending on location."
+          ]
+        },
+        {
+          "heading": "Shipping charges",
+          "paragraphs": [
+            "Any shipping charges are shown before you confirm your order."
+          ]
+        },
+        {
+          "heading": "Damaged or missing items",
+          "paragraphs": [
+            "If your order arrives damaged or incomplete, contact us within 48 hours at {{contact.email}} with photos and your order details."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "{{business.legalName}}, {{address}}. Phone: {{contact.phone}}."
+          ]
+        }
+      ]
+    }
+  ]
+}
