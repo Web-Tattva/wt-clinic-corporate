@@ -9,13 +9,12 @@
  * Rules:
  * - Pages and components never import JSON directly. They call these functions.
  * - Every getter is async, even though JSON is synchronous today.
- * - JSON is loaded with dynamic import() inside the functions, so a client component
- *   that imports submitForm() does not bundle the content files.
+ * - Server-only. Never import this file from a client component: it would bundle the
+ *   content JSON into browser JS. Form submission lives in ./forms.ts (client-safe).
  */
 import { z } from "zod";
 
 import {
-  contactFormSchema,
   faqsSchema,
   gallerySchema,
   legalSchema,
@@ -24,16 +23,13 @@ import {
   statsSchema,
   teamSchema,
   testimonialsSchema,
-  type ContactFormInput,
   type Faq,
-  type FormKind,
   type GalleryItem,
   type LegalKey,
   type LegalPage,
   type Service,
   type Site,
   type Stat,
-  type SubmitFormResult,
   type TeamMember,
   type Testimonial,
   type UiStrings,
@@ -217,44 +213,4 @@ export async function getLegalPages(): Promise<LegalPage[]> {
 
 export async function getLegalPage(slug: string): Promise<LegalPage | undefined> {
   return (await getLegalPages()).find((p) => p.slug === slug);
-}
-
-/* -------------------------------------------------------------------------- */
-/* Forms                                                                      */
-/* -------------------------------------------------------------------------- */
-
-/**
- * Submit a form. Today:
- * - if site.json forms.endpoint is set, POSTs JSON to it;
- * - otherwise it is a stub that validates and resolves successfully (nothing is sent).
- * A backend can replace this body later; the contact form UI does not change.
- */
-export async function submitForm(kind: FormKind, input: ContactFormInput): Promise<SubmitFormResult> {
-  const parsed = contactFormSchema.safeParse(input);
-  if (!parsed.success) return { ok: false, error: "invalid" };
-
-  const { company, ...values } = parsed.data;
-  if (company) return { ok: true }; // honeypot filled: silently drop spam
-
-  const site = await loadSite();
-  const endpoint = site.forms.endpoint;
-
-  if (!endpoint) {
-    if (process.env.NODE_ENV !== "production") {
-      console.info(`[submitForm stub] ${kind}`, values);
-    }
-    await new Promise((resolve) => setTimeout(resolve, 600));
-    return { ok: true };
-  }
-
-  try {
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ form: kind, ...values }),
-    });
-    return res.ok ? { ok: true } : { ok: false, error: "network" };
-  } catch {
-    return { ok: false, error: "network" };
-  }
 }

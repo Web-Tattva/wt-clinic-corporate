@@ -8,7 +8,7 @@ import { useForm } from "react-hook-form";
 
 import { CheckboxField, SelectField, TextareaField, TextField } from "@/components/forms/fields";
 import { Button } from "@/components/ui/button";
-import { submitForm } from "@/lib/data";
+import { submitForm } from "@/lib/forms";
 import {
   contactFormSchema,
   type ContactFormInput,
@@ -21,6 +21,8 @@ type ContactFormProps = {
   /** Privacy page link text + href (null if the privacy page is disabled). */
   privacy: { label: string; href: string | null };
   services: { value: string; label: string }[];
+  /** site.json forms.endpoint (empty = stub). */
+  endpoint: string;
 };
 
 const DEFAULTS: ContactFormInput = {
@@ -33,7 +35,7 @@ const DEFAULTS: ContactFormInput = {
   company: "",
 };
 
-export function ContactForm({ copy, privacy, services }: ContactFormProps) {
+export function ContactForm({ copy, privacy, services, endpoint }: ContactFormProps) {
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const form = useForm<ContactFormInput, unknown, ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -45,7 +47,7 @@ export function ContactForm({ copy, privacy, services }: ContactFormProps) {
 
   async function onSubmit(values: ContactFormValues) {
     setStatus("idle");
-    const result = await submitForm("contact", values);
+    const result = await submitForm("contact", values, endpoint);
     if (result.ok) {
       reset(DEFAULTS);
       setStatus("success");

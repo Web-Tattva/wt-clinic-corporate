@@ -87,7 +87,7 @@ Set `WT_OUTPUT=server` (or run `pnpm build:server`) to build a normal Next.js ap
 
 ## How the data layer works
 
-Pages only call async functions from `src/lib/data.ts`: `getSite()`, `getPage()`, `getServices()`, `getService()`, `getItem()`, `getTeam()`, `getTestimonials()`, `getFaqs()`, `getGallery()`, `getStats()`, `getLegalPages()`, `getLegalPage()`, `submitForm()`. Today they read and validate the JSON files. Later a backend replaces their bodies with the same return types.
+Pages only call async functions from `src/lib/data.ts`: `getSite()`, `getPage()`, `getServices()`, `getService()`, `getItem()`, `getTeam()`, `getTestimonials()`, `getFaqs()`, `getGallery()`, `getStats()`, `getLegalPages()`, `getLegalPage()`. Today they read and validate the JSON files. Later a backend replaces their bodies with the same return types. The contact form calls `submitForm()` from the client-safe `src/lib/forms.ts` (endpoint passed in as a prop), so content JSON never ships to the browser.
 
 ## Adapting to a niche
 

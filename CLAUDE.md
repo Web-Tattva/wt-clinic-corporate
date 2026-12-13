@@ -16,7 +16,7 @@ Next.js 16 (App Router, static export by default) · React 19 · TypeScript stri
    - `content/legal.json`: legal page templates with `{{placeholders}}`.
    - `data/*.json`: lists (services, team, testimonials, faqs, gallery, stats).
    - If you need a new string, add it to the JSON **and** to the zod schema in `src/lib/schema.ts`, then pass it in as a prop.
-2. **All data access goes through `src/lib/data.ts`.** Pages and components never import JSON files and never `fetch` content. They call `getSite()`, `getServices()`, `getItem()`, `submitForm()`, and so on. Keep these functions async and keep their return types stable: the backend will swap their bodies, not their signatures.
+2. **All data access goes through `src/lib/data.ts`.** Pages and components never import JSON files and never `fetch` content. They call `getSite()`, `getServices()`, `getItem()`, and so on. `data.ts` is server-only. Form submission is `submitForm()` in the client-safe `src/lib/forms.ts`; the page passes `site.forms.endpoint` to the form as a prop. Keep these functions async and keep their return types stable: the backend will swap their bodies, not their signatures.
 3. **Every content file has a strict zod schema** in `src/lib/schema.ts`. Unknown keys are errors. When you add a field, update the schema, the JSON, and (if needed) `scripts/validate-content.ts`. `pnpm validate` must pass.
 4. **Keep the template generic.** No niche-specific wording, layouts, colours or features in wt-base. Niche ideas belong in a foundation template created from wt-base.
 5. **Visual values live in `src/theme/tokens.ts`** (colours, radius, shadow, spacing, motion) and `src/theme/fonts.ts`. Do not hard-code brand colours in components. Use the Tailwind utilities mapped in `src/app/globals.css` (`bg-primary`, `text-muted-foreground`, `bg-surface`, `py-section`, `max-w-site`, `font-heading`...).
@@ -36,7 +36,8 @@ scripts/validate-content.ts  `pnpm validate`: schemas + cross-file checks
 scripts/postbuild.ts       flattens prefetch files in out/ (works around a Next.js export bug on Windows)
 scripts/optimize-images.ts `pnpm images`: JPG/PNG -> WebP
 src/lib/schema.ts          zod schemas + types for all content and forms
-src/lib/data.ts            data access layer (the only thing a backend replaces)
+src/lib/data.ts            data access layer, server-only (the only thing a backend replaces, with forms.ts)
+src/lib/forms.ts           client-safe submitForm(kind, input, endpoint)
 src/lib/site-utils.ts      server helpers: tel/WhatsApp/maps links, hours, absolute URLs
 src/lib/paths.ts           client-safe helpers (no imports)
 src/lib/routes.ts          static routes list (sitemap + link validation)

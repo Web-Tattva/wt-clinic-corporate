@@ -44,6 +44,7 @@ export default async function ContactPage() {
               copy={ui.form}
               privacy={{ label: ui.cookie.policyLink, href: privacy ? `/legal/${privacy.slug}` : null }}
               services={services.map((s) => ({ value: s.title, label: s.title }))}
+              endpoint={site.forms.endpoint}
             />
           </div>
           <div>
