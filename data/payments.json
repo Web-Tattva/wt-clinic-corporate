@@ -1,0 +1,38 @@
+[
+  {
+    "name": "UPI (GPay / PhonePe / BHIM)",
+    "group": "payment",
+    "detail": "Instant QR at OPD & pharmacy",
+    "icon": "smartphone"
+  },
+  {
+    "name": "Credit & Debit Cards",
+    "group": "payment",
+    "detail": "Visa, Mastercard, RuPay",
+    "icon": "credit-card"
+  },
+  {
+    "name": "No-Cost Medical EMI",
+    "group": "payment",
+    "detail": "Available on surgical packages",
+    "icon": "indian-rupee"
+  },
+  {
+    "name": "Star Health & HDFC ERGO",
+    "group": "insurance",
+    "detail": "Cashless IPD & day-care TPA",
+    "icon": "shield-check"
+  },
+  {
+    "name": "ICICI Lombard & Bajaj Allianz",
+    "group": "insurance",
+    "detail": "24x7 pre-authorisation desk",
+    "icon": "landmark"
+  },
+  {
+    "name": "CGHS / ECHS / ESIC",
+    "group": "insurance",
+    "detail": "Empanelled govt. schemes",
+    "icon": "building"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "icon": "award",
+    "title": "NABH Accredited",
+    "issuer": "Quality Council of India",
+    "detail": "Full Hospital Accreditation",
+    "sample": true
+  },
+  {
+    "icon": "microscope",
+    "title": "NABL Certified Lab",
+    "issuer": "ISO 15189:2022",
+    "detail": "24x7 Pathology & Diagnostics",
+    "sample": true
+  },
+  {
+    "icon": "shield-check",
+    "title": "ISO 9001:2015",
+    "issuer": "Clinical Quality Systems",
+    "detail": "Patient Safety Protocols",
+    "sample": true
+  },
+  {
+    "icon": "stamp",
+    "title": "Green OT Certified",
+    "issuer": "Bureau Veritas",
+    "detail": "Modular HEPA Theatres",
+    "sample": true
+  }
+]

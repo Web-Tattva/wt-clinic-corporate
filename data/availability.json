@@ -1,0 +1,11 @@
+{
+  "slotMinutes": 20,
+  "bookingWindowDays": 14,
+  "minNoticeMinutes": 60,
+  "busyRate": 0.25,
+  "closedDates": [],
+  "periods": {
+    "afternoon": "12:00",
+    "evening": "17:00"
+  }
+}

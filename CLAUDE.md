@@ -1,108 +1,126 @@
-# wt-base: Web Tattva base template
+# wt-clinic-corporate: Clinics, Salons & Appointment Businesses, "Corporate Trust"
 
-The starter every Web Tattva foundation (niche) template is created from, and through those, every client site.
-Frontend only for now. A backend will replace the data layer later.
+A Web Tattva **foundation template**, created from [wt-base](https://github.com/Web-Tattva/wt-base). It covers the "Clinics, Salons & Appointment Businesses" family in the **Corporate Trust** style: calm navy/neutral palette, deep `band` sections for stat counters and footer, 24×7 emergency number bar, accreditation seals, TPA/empanelment logos, departments grid, interactive doctor/staff finder, and 5-step appointment booking.
+
+Signature moment: **Departments grid, interactive doctor finder, 24×7 emergency number bar, and accreditation badges** (plus `CountUp` stat counters and empanelled partner logos).
+
+The demo is a fictional multispeciality hospital (**"Sahyadri Multispeciality Hospital"**, Deccan Gymkhana, Pune, INR prices). Client sites and other niches are made by editing only `content/*.json`, `data/*.json`, `public/images/` and the theme tokens.
+
+Frontend only. Bookings and contact forms are UI-only with mock responses (see `src/lib/forms.ts` and `src/lib/booking.ts`). A backend will replace the data layer later.
 
 Also read `AGENTS.md`: this project uses Next.js 16, which differs from older Next.js. Check `node_modules/next/dist/docs/` before using an API you are unsure of.
 
+## Niches this template suits
+
+Any established clinic, hospital, diagnostic lab, or appointment-based brand that wants institutional credibility, accreditations, and a searchable specialist/staff directory:
+
+- **Hospitals & Medical Centres:** multispeciality hospitals, dental hospitals, eye hospitals & optical stores, fertility & IVF clinics, orthopaedic clinics, paediatric clinics, veterinary hospitals, physiotherapy centres.
+- **Diagnostics & Wellness:** diagnostic & pathology laboratories, dermatologists, skin clinics, hair transplant clinics, Ayurveda & homeopathy centres, wellness centres, nutritionists & dieticians, counselling & mental wellness professionals.
+- **Salons, Personal Care & Workshops:** premium beauty & hair salons, spas, nail studios, bridal makeup & mehendi artists, personal trainers, automobile garages, car service & detailing studios, bike repair shops, driving schools, tailors, laundry & dry cleaners, pet grooming & training centres.
+
+For medical/aesthetic clinics with before/after photos, set `compliance.resultsPhotos` (`"toggle"` shows a compliance toggle to hide/show results; `"hidden"` hides them completely; `"shown"` displays them without toggle) and configure `compliance.medicalNotice`. For non-medical businesses (salons, garages), clear `medicalNotice` or tailor it, and set `features.emergencyBar: false` if a 24×7 emergency strip is not needed.
+
 ## Stack
 
-Next.js 16 (App Router, static export by default) · React 19 · TypeScript strict · Tailwind CSS 4 · shadcn/ui (Radix) · next/font · zod 4 · react-hook-form · motion (LazyMotion) · Lenis (optional) · pnpm.
+Next.js 16 (App Router, static export) · React 19 · TypeScript strict · Tailwind CSS 4 · shadcn/ui (Radix only where needed) · next/font · zod 4 · react-hook-form · Lenis (optional) · pnpm. Motion is CSS-only (`<Reveal>` scroll-driven fade) plus `<CountUp>` (`requestAnimationFrame` for stat counters, off under `lite` and `prefers-reduced-motion`).
 
 ## Rules (do not break these)
 
-1. **No business text inside components.** Every word a visitor can read comes from JSON:
-   - `content/site.json`: business info, contact, nav, footer, SEO, compliance flags, feature flags, page copy (`pages`), and UI microcopy (`ui`: button labels, form labels, error messages, aria-labels, 404 text).
-   - `content/legal.json`: legal page templates with `{{placeholders}}`.
-   - `data/*.json`: lists (services, team, testimonials, faqs, gallery, stats).
-   - If you need a new string, add it to the JSON **and** to the zod schema in `src/lib/schema.ts`, then pass it in as a prop.
-2. **All data access goes through `src/lib/data.ts`.** Pages and components never import JSON files and never `fetch` content. They call `getSite()`, `getServices()`, `getItem()`, and so on. `data.ts` is server-only. Form submission is `submitForm()` in the client-safe `src/lib/forms.ts`; the page passes `site.forms.endpoint` to the form as a prop. Keep these functions async and keep their return types stable: the backend will swap their bodies, not their signatures.
-3. **Every content file has a strict zod schema** in `src/lib/schema.ts`. Unknown keys are errors. When you add a field, update the schema, the JSON, and (if needed) `scripts/validate-content.ts`. `pnpm validate` must pass.
-4. **Keep the template generic.** No niche-specific wording, layouts, colours or features in wt-base. Niche ideas belong in a foundation template created from wt-base.
-5. **Visual values live in `src/theme/tokens.ts`** (colours, radius, shadow, spacing, motion) and `src/theme/fonts.ts`. Do not hard-code brand colours in components. Use the Tailwind utilities mapped in `src/app/globals.css` (`bg-primary`, `text-muted-foreground`, `bg-surface`, `py-section`, `max-w-site`, `font-heading`...).
-6. **Static-export safe.** No cookies/headers/request-time APIs, no server actions, no API routes, no `next.config` redirects/rewrites/headers. Every dynamic route has `generateStaticParams` and `dynamicParams = false`. Metadata routes use `export const dynamic = "force-static"`.
-7. **Performance budget: Lighthouse mobile 90+ on every page.** Do not add `<Reveal>` or any animation to above-the-fold content (it delays LCP). Never use `backdrop-blur`/`backdrop-filter` on fixed or sticky elements: measured on this template it added about 1.5 s of Total Blocking Time and cost 20+ Lighthouse points. Use a near-opaque background instead. Content images must be WebP/AVIF (run `pnpm images`), never large SVG illustrations: rasterising the old SVG hero placeholder alone cost about 1 s of main-thread time. Third-party embeds (maps, video, chat widgets) load on click, like `MapEmbed` and `YouTubeLite`. Client components import only what they need: never import `src/lib/site-utils.ts`, `schema.ts` values or `data.ts` from a client component unless that page really needs zod (only the contact form does). Use `src/lib/paths.ts` for client-safe helpers.
-8. **Accessibility.** One `<h1>` per page (Hero or PageHeader). Icons are decorative unless given a `label`. Interactive elements are at least 40px tall. External links open in a new tab and include `ui.externalLinkSuffix` for screen readers.
-9. **Honest content.** Placeholder testimonials, team members and stats carry `"sample": true` and show a visible "Sample" badge. Sample reviews are never emitted as structured data. `pnpm validate` blocks a live site (`demoBadge.enabled: false`) that still has sample items, example.com addresses or the sample phone number.
+1. **No business text inside components.** Every word a visitor can read comes from JSON (`content/site.json`, `content/legal.json`, `data/*.json`). If you need a new string, add it to JSON **and** to the zod schema in `src/lib/schema.ts`, then pass it in as a prop.
+2. **All data access goes through `src/lib/data.ts`.** Pages and components never import JSON directly and never `fetch` content. `data.ts` is server-only. Form submission is `submitForm({ kind, input }, endpoint)` in the client-safe `src/lib/forms.ts`.
+3. **Every content file has a strict zod schema** in `src/lib/schema.ts`. Unknown keys are errors. Run `pnpm validate` after editing JSON.
+4. **Keep the template generic within its family.** Nothing hospital-specific in components: hospital copy lives only in JSON and images.
+5. **Visual values live in `src/theme/tokens.ts`** (`COLOR_PRESETS`, radius, shadow, spacing) and `src/theme/fonts.ts`. Use Tailwind utilities (`bg-primary`, `bg-band`, `text-band-accent`, `bg-emergency`, `bg-surface`, `py-section`, `max-w-site`, `font-heading`).
+6. **Static-export safe.** No cookies/headers/request-time APIs, no server actions, no API routes. Every dynamic route has `generateStaticParams` and `dynamicParams = false`.
+7. **Performance budget.** Lighthouse mobile performance 85+ (90+ with `features.lite`):
+   - `<Reveal>` uses CSS scroll-driven animation; `<CountUp>` shows final values on SSR and is off under `lite` and `prefers-reduced-motion`.
+   - Heavy effects go through `<HeavyEffect>` (`src/components/motion/heavy-effect.tsx`) with static/poster fallbacks.
+   - No `backdrop-blur` on fixed/sticky elements.
+   - Images are WebP (`pnpm images`); maps and video load on click (`MapEmbed`).
+   - Only the active font pairing is imported in `src/theme/fonts.ts`.
+8. **Accessibility.** One `<h1>` per page. Interactive elements >= 40px tall. `<dl>` contains only `div > dt + dd`.
+9. **Honest content.** Sample items carry `"sample": true` and show a visible "Sample" badge. `pnpm validate` blocks shipping a live site (`demoBadge.enabled: false`) with sample items or placeholder domains/phones.
 
-## Map of the code
+## Switching the colour preset and font pairing
 
-```
-content/site.json          business + page copy + UI strings + flags (single source of text)
-content/legal.json         privacy / terms / refund / shipping templates ({{placeholders}})
-data/*.json                services, team, testimonials, faqs, gallery, stats
-public/images/             images (ship pre-optimised WebP/AVIF/SVG: no optimiser in static export)
-scripts/validate-content.ts  `pnpm validate`: schemas + cross-file checks
-scripts/postbuild.ts       flattens prefetch files in out/ (works around a Next.js export bug on Windows)
-scripts/optimize-images.ts `pnpm images`: JPG/PNG -> WebP
-src/lib/schema.ts          zod schemas + types for all content and forms
-src/lib/data.ts            data access layer, server-only (the only thing a backend replaces, with forms.ts)
-src/lib/forms.ts           client-safe submitForm(kind, input, endpoint)
-src/lib/site-utils.ts      server helpers: tel/WhatsApp/maps links, hours, absolute URLs
-src/lib/paths.ts           client-safe helpers (no imports)
-src/lib/routes.ts          static routes list (sitemap + link validation)
-src/lib/seo/               metadata builder, JSON-LD builders, category -> schema.org type
-src/theme/                 tokens.ts (design tokens -> CSS variables), fonts.ts (next/font)
-src/components/ui/         shadcn/ui source (edit sparingly; keep shadcn conventions)
-src/components/primitives/ Container, Section, Grid, Heading, Button, Card, Badge, Icon, Image, Modal, Drawer, Tabs, Accordion, SmartLink
-src/components/forms/      react-hook-form + zod fields (TextField, TextareaField, SelectField, CheckboxField)
-src/components/layout/     Header, MobileMenu, NavLinks, Footer, SiteLogo
-src/components/features/   WhatsAppButton, MobileCallBar, ContactForm, MapEmbed, YouTubeLite, CookieNotice, DemoBadge, JsonLd
-src/components/sections/   Hero, PageHeader, ServicesGrid, StatsBand, Testimonials, TeamGrid, FaqList, GalleryGrid, ContactDetails, CtaBand, ValuesGrid
-src/components/motion/     MotionProvider (reduced motion + lite flag), Reveal, SmoothScrollProvider (Lenis)
-src/components/theme/      ThemeScript (no-flash light/dark), ThemeToggle
-src/app/                   routes: / about services services/[slug] gallery faq contact legal/[slug] 404, sitemap.xml, robots.txt, og.png
-```
+- **Colour:** `content/site.json` → `theme.colorPreset`:
+  - `"navy"` (default): multispeciality hospitals, diagnostic labs, dental hospitals, eye hospitals, auto service centres.
+  - `"teal"`: physiotherapy, wellness, Ayurveda, paediatrics, pet care, spas.
+  - `"maroon"`: heritage clinics, bridal makeup, specialist centres, premium salons.
+  Presets live in `COLOR_PRESETS` in `src/theme/tokens.ts`, and their names in `COLOR_PRESET_NAMES` in `src/theme/presets.ts`.
+- **Fonts:** change the one import in `src/theme/fonts.ts`:
+  - `./font-pairings/corporate` (default): IBM Plex Sans headings + Inter body (hospitals, clinics, diagnostics, garages).
+  - `./font-pairings/classic`: Source Serif 4 headings + Source Sans 3 body (ayurveda, counselling, heritage salons, spas).
+
+## Sections
+
+Every section is a component in `src/components/sections/` taking data and copy as props. Each page lists its section order in `content/site.json` → `pages.<page>.sections`. `SectionList` (`src/components/sections/registry.tsx`) alternates `default` / `surface` backgrounds automatically (`stats` always uses `tone="band"`).
+
+### Shared sections (`sharedSections` in `src/components/sections/registry.tsx`)
+
+| Key | Component | Props (besides `tone`, `id`) | Data |
+| --- | --- | --- | --- |
+| `certifications` | `CertificationsStrip` | `copy`, `certifications`, `sampleLabel` | `data/certifications.json` |
+| `trustBadges` | `TrustBadges` | `copy`, `badges` | `data/trust-badges.json` |
+| `services` | `ServicesSection` | `copy`, `services`, `learnMoreLabel`, `minutesLabel`, `showImages?`, `viewAll?` | `data/services.json` |
+| `process` | `ProcessSteps` | `copy`, `steps` | `data/process.json` |
+| `stats` | `StatsSection` | `copy`, `stats`, `locale`, `sampleLabel` | `data/stats.json` |
+| `team` | `TeamSection` | `copy`, `team`, `labels`, `departments?`, `limit?`, `viewAll?` | `data/team.json` |
+| `clients` | `ClientLogos` | `copy`, `clients`, `sampleLabel` | `data/clients.json` |
+| `packages` | `PackagesSection` | `copy`, `packages`, `labels`, `money`, `viewAll?` | `data/packages.json` |
+| `payments` | `PaymentsRow` | `copy`, `items`, `labels` | `data/payments.json` |
+| `gallery` | `GallerySection` | `copy?`, `photos`, `categories?`, `labels`, `viewAll?` | `data/gallery.json` |
+| `results` | `ResultsSection` | `copy`, `results`, `mode`, `labels`, `serviceNames`, `lite?` | `data/gallery.json` |
+| `reviews` | `ReviewsSection` | `copy?`, `reviews`, `sampleLabel`, `limit?`, `viewAll?`, `serviceNames?` | `data/testimonials.json` |
+| `hours` | `HoursSection` | `copy`, `site` | `content/site.json` |
+| `blog` | `BlogSection` | `copy`, `posts`, `labels`, `locale`, `viewAll?` | `data/posts.json` |
+| `faq` | `FaqSection` | `copy?`, `faqs`, `limit?`, `viewAll?` | `data/faqs.json` |
+| `cta` | `CtaSection` | `copy`, `externalLabel` | `content/site.json` → `blocks.cta` |
+
+### Page-only sections & Family UI blocks
+
+- **Page-only sections:** `HeroSection` (`home`, supports framed photo + badge or `NextSlotCard` via `showBookingCard`), `StorySection` & `ValuesSection` (`about`), `ServiceDetail` (`services.detail`), `TeamProfile` (`team.detail`), `FeeTable` (`pricing`), `ReviewSummary` (`reviews`), `PostGrid` & `PostBody` (`blog`), `ContactMain` & `MapSection` (`contact`), `ViewAll` (`gallery`).
+- **Family & Corporate UI blocks (`src/components/features/`):**
+  - `EmergencyBar`: 24×7 emergency/helpline bar above the header (`features.emergencyBar`).
+  - `DoctorFinder`: interactive search + department filter for doctors/staff (`TeamSection` when `departments` are passed).
+  - `CountUp`: animated numeric counters for `StatsSection` (`requestAnimationFrame`, off under `lite` / reduced motion).
+  - `OpenNow`: live open/closed status from `contact.hours` + `contact.timeZone`.
+  - `NextSlotCard`: hero widget showing open-now status, service selector, and next available slot (toggleable via `pages.home.hero.showBookingCard`).
+  - `StickyBookBar`: mobile sticky bottom bar with Book CTA, Call, and WhatsApp (`features.stickyBook`).
+  - `BookingFlow` + `SlotPicker`: 5-step appointment booking (department → doctor or "any available" → date & slot → details → confirmation) driven by `data/availability.json` and `src/lib/booking.ts`.
+  - `ResultsToggle` + `BeforeAfterSlider`: compliance toggle to hide/show before/after results, with accessible range-input slider (static side-by-side under `lite`).
+  - `GalleryGrid`: filterable facility photo grid with lightbox.
+
+## Pages and routes
+
+`/` · `/services/` · `/services/[slug]/` · `/team/` · `/team/[slug]/` · `/book/` · `/pricing/` · `/gallery/` · `/reviews/` · `/blog/` · `/blog/[slug]/` · `/about/` · `/faq/` · `/contact/` · `/legal/[slug]/` · 404.
+
+## JSON files to edit when adapting to a new niche
+
+| File | What to edit |
+| --- | --- |
+| `content/site.json` | Business name, tagline, address, hours, timeZone, emergency bar copy, nav, footer, SEO, `theme.colorPreset`, `features`, `compliance`, `blocks` copy, `pages.<page>.sections` order, `ui` strings |
+| `content/legal.json` | Privacy, terms, and refund page templates (`{{placeholders}}`) |
+| `data/certifications.json` | Accreditation badges / certifications (NABH, NABL, ISO, etc.) |
+| `data/clients.json` | Empanelled TPAs, insurers, government schemes, or corporate partners |
+| `data/services.json` | Departments/services, durations (`durationMins`), fees, descriptions |
+| `data/team.json` | Doctors / consultants / stylists / mechanics, roles, credentials, schedules, departments offered |
+| `data/availability.json` | Slot duration (`slotMinutes`), booking window, min notice, busy rate, closed dates, morning/afternoon/evening cutoffs |
+| `data/packages.json` | Health checkup / membership / service packages, MRP vs offer price, included items |
+| `data/payments.json` | Accepted payment methods (UPI, cards, EMI) and insurance/TPA partners |
+| `data/gallery.json` | Categories, facility photos, and before/after results pairs |
+| `data/testimonials.json` | Patient/client reviews (`sample: true` for demo items) |
+| `data/faqs.json` | Frequently asked questions (optionally linked to service slugs) |
+| `data/posts.json` | Blog / health tips articles with structured blocks (`p`, `h2`, `ul`, `tip`) |
+| `data/stats.json` | Numeric `CountUp` counters (`value`, `prefix`, `suffix`, `decimals`, `icon`, `label`, `detail`) |
+| `data/trust-badges.json` | 4 short trust highlights |
+| `data/process.json` | 4-step "How it works" flow |
 
 ## Commands
 
-```bash
-pnpm dev          # local dev server
-pnpm validate     # validate all content (runs automatically before build)
-pnpm lint         # ESLint
-pnpm typecheck    # route types + tsc --noEmit
-pnpm check        # validate + lint + typecheck
-pnpm build        # validate + static export to out/
-pnpm preview      # serve out/ locally (after build)
-pnpm images       # convert public/images/*.jpg|png to optimised WebP
-```
-
-Before you finish any change: `pnpm check && pnpm build` must pass.
-
-## Feature flags (content/site.json)
-
-| Flag | Effect |
-| --- | --- |
-| `features.lite` | Turns off reveal animations and smooth scroll (fastest possible site). |
-| `features.smoothScroll` | Lenis smooth scrolling (off by default; ignored when `lite` or reduced motion). |
-| `features.whatsappButton` | Floating WhatsApp button with the prefilled `contact.whatsappMessage`. |
-| `features.mobileCallBar` | Sticky Call + WhatsApp bar on phones (the floating WhatsApp button then hides on phones). |
-| `features.themeToggle` | Light/dark switch in the header. `theme.defaultMode` sets the starting mode. |
-| `demoBadge.enabled` | "Demo website by Web Tattva" pill. **false = live client site** (stricter validation). |
-| `compliance.cookieNotice` | Cookie/storage notice. |
-| `compliance.legalPages.*` | Which legal pages are built and linked in the footer. |
-| `seo.noindex` | Keeps the site out of search engines (robots.txt disallow, meta noindex, empty sitemap). Use for demos. |
-| `forms.endpoint` | Empty = stub. An https URL = the contact form POSTs JSON there. |
-
-## How to adapt this template to a niche
-
-Goal: a foundation template (e.g. `wt-dentist`, `wt-restaurant`) that still follows every rule above.
-
-1. **Create the repo from the template.** On GitHub use "Use this template" on Web-Tattva/wt-base, or `gh repo create Web-Tattva/wt-<niche> --template Web-Tattva/wt-base --public --clone`. Then `pnpm install`.
-2. **Set the category.** `business.category` in `content/site.json` (see `src/lib/seo/categories.ts` for the list and the schema.org type each one maps to). Add a new key there if the niche is missing. Use `business.schemaType` only for one-off overrides.
-3. **Write niche sample content.** Replace the copy in `content/site.json` (`pages`, `nav`, `footer`, `seo`) and the lists in `data/*.json` with realistic, niche-specific sample content. Keep `"sample": true` on testimonials, team and stats. Keep `demoBadge.enabled: true` and `seo.noindex: true` in the foundation template.
-4. **Re-skin.** Change colours, radius and shadows in `src/theme/tokens.ts` (check AA contrast for every foreground/background pair), fonts in `src/theme/fonts.ts`, and `tokens.og` for the share image. Replace `public/images/*` with optimised images (drop JPG/PNG in, run `pnpm images`, use the .webp with the printed `width`/`height` in JSON; aim for at most about 200 KB each) and `src/app/icon.svg`.
-5. **Pick icons.** Content references icons by key. Add any missing lucide icon to `src/components/primitives/icon-names.ts` and `icon-registry.ts`.
-6. **Add niche data or pages, the right way.**
-   - New list (e.g. `data/menu.json`): add a zod schema in `schema.ts`, a getter in `data.ts` (validated, async), checks in `scripts/validate-content.ts`, then a section component that receives data and copy as props.
-   - New page (e.g. `src/app/menu/page.tsx`): copy in `site.json` → `pages.menu` (schema too), metadata via `pageMetadata()`, breadcrumbs JSON-LD, add the path to `src/lib/routes.ts` so the sitemap and link checks include it.
-   - New UI strings go in `site.json` → `ui` (and the schema).
-7. **Keep it shared.** If a change would help every niche (a bug fix, a better primitive), make it in wt-base first and pull it into the foundation templates.
-8. **Verify.** `pnpm check && pnpm build`, then run Lighthouse (mobile) on the home page and one inner page: 90+ on Performance, Accessibility, Best Practices and SEO.
-
-## Making a client site from a foundation template
-
-1. Create the repo from the foundation template.
-2. Replace all of `content/site.json` and `data/*.json` with the client's real details. Remove or replace every `"sample": true` item.
-3. Set `url` to the real domain, `seo.noindex: false`, `demoBadge.enabled: false`, check `compliance` (legal pages, `jurisdiction`, `gstin`, `grievanceOfficer`, `legalLastUpdated`). Have the client review the legal text: it is a generic starting point, not legal advice.
-4. `pnpm build` (validation will refuse placeholders on a live site), then deploy.
+- `pnpm dev` — local dev server
+- `pnpm validate` — validate all JSON against zod schemas + cross-file checks
+- `pnpm check` — `validate` + `lint` + `typecheck`
+- `pnpm build` — `validate` + Next.js static export to `out/` + postbuild cleanup
+- `pnpm preview` — serve `out/` locally
+- `pnpm images` — convert JPG/PNG in `public/images/` to optimised WebP

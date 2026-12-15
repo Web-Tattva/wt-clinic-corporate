@@ -1,8 +1,117 @@
-[
-  { "src": "/images/placeholder-gallery-1.webp", "alt": "Sample photo 1", "width": 1200, "height": 900, "caption": "Recent project" },
-  { "src": "/images/placeholder-gallery-2.webp", "alt": "Sample photo 2", "width": 1200, "height": 900, "caption": "Our workspace" },
-  { "src": "/images/placeholder-gallery-3.webp", "alt": "Sample photo 3", "width": 1200, "height": 900, "caption": "Team at work" },
-  { "src": "/images/placeholder-gallery-4.webp", "alt": "Sample photo 4", "width": 1200, "height": 900, "caption": "Before and after" },
-  { "src": "/images/placeholder-gallery-5.webp", "alt": "Sample photo 5", "width": 1200, "height": 900, "caption": "Happy customer" },
-  { "src": "/images/placeholder-gallery-6.webp", "alt": "Sample photo 6", "width": 1200, "height": 900, "caption": "Quality check" }
-]
+{
+  "categories": [
+    { "id": "facility", "label": "Hospital & Reception" },
+    { "id": "critical-care", "label": "ICU & Operation Theatres" },
+    { "id": "diagnostics", "label": "Diagnostics & Pharmacy" }
+  ],
+  "photos": [
+    {
+      "caption": "24x7 Emergency & Main Hospital Entrance",
+      "category": "facility",
+      "image": {
+        "src": "/images/gallery/reception.webp",
+        "alt": "Main hospital reception and emergency entrance",
+        "width": 1200,
+        "height": 795
+      },
+      "featured": true
+    },
+    {
+      "caption": "48-Bed Medical & Cardiac Intensive Care Unit",
+      "category": "critical-care",
+      "image": {
+        "src": "/images/gallery/icu.webp",
+        "alt": "Modern intensive care unit bed with multi-parameter monitors",
+        "width": 1200,
+        "height": 795
+      },
+      "featured": true
+    },
+    {
+      "caption": "Modular HEPA-Filtered Operation Theatre",
+      "category": "critical-care",
+      "image": {
+        "src": "/images/gallery/ot.webp",
+        "alt": "Surgical team inside modular operation theatre",
+        "width": 1200,
+        "height": 800
+      },
+      "featured": true
+    },
+    {
+      "caption": "NABL-Certified 24x7 Pathology & Diagnostics Lab",
+      "category": "diagnostics",
+      "image": {
+        "src": "/images/gallery/diagnostics-lab.webp",
+        "alt": "Automated pathology laboratory bench and technician",
+        "width": 1200,
+        "height": 1680
+      },
+      "featured": true
+    },
+    {
+      "caption": "Private & Twin-Sharing Inpatient Wards",
+      "category": "facility",
+      "image": {
+        "src": "/images/gallery/ward.webp",
+        "alt": "Clean hospital inpatient corridor and ward",
+        "width": 1200,
+        "height": 664
+      },
+      "featured": true
+    },
+    {
+      "caption": "24x7 In-House Hospital Pharmacy",
+      "category": "diagnostics",
+      "image": {
+        "src": "/images/gallery/pharmacy.webp",
+        "alt": "Hospital pharmacy counter with organised medicines",
+        "width": 1200,
+        "height": 1800
+      },
+      "featured": true
+    }
+  ],
+  "results": [
+    {
+      "slug": "skin-recovery-4-weeks",
+      "title": "Post-Treatment Dermatological Recovery",
+      "service": "general-surgery",
+      "summary": "Illustrative clinical recovery milestone following 4-week outpatient wound & skin care protocol.",
+      "before": {
+        "src": "/images/gallery/result-skin-before.webp",
+        "alt": "Sample clinical skin condition before outpatient treatment",
+        "width": 800,
+        "height": 600
+      },
+      "after": {
+        "src": "/images/gallery/result-skin-after.webp",
+        "alt": "Sample healed skin appearance after 4 weeks of care",
+        "width": 800,
+        "height": 600
+      },
+      "featured": true,
+      "sample": true
+    },
+    {
+      "slug": "nail-bed-restoration",
+      "title": "Outpatient Nail Bed Restoration",
+      "service": "orthopaedics",
+      "summary": "Illustrative 6-week outpatient recovery tracking with weekly dressing & podiatry review.",
+      "before": {
+        "src": "/images/gallery/result-nail-before.webp",
+        "alt": "Sample nail condition before outpatient procedure",
+        "width": 800,
+        "height": 600
+      },
+      "after": {
+        "src": "/images/gallery/result-nail-after.webp",
+        "alt": "Sample healthy nail recovery after 6 weeks",
+        "width": 800,
+        "height": 600
+      },
+      "featured": true,
+      "sample": true
+    }
+  ]
+}

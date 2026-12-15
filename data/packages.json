@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "executive-health-check",
+    "name": "Executive Health Checkup",
+    "summary": "Comprehensive 62-parameter annual screening with physician review, ECG, chest X-ray and ultrasound.",
+    "price": 2499,
+    "mrp": 3800,
+    "badge": "Most popular",
+    "includes": [
+      "CBC, ESR & Blood Grouping",
+      "Fasting Blood Sugar & HbA1c",
+      "Lipid Profile, Liver (LFT) & Kidney (KFT)",
+      "Thyroid Profile (TSH, T3, T4) & Vitamin D",
+      "ECG, Chest X-Ray & Abdomen Ultrasound",
+      "Senior Physician Report Review"
+    ],
+    "highlight": true
+  },
+  {
+    "slug": "cardiac-wellness-panel",
+    "name": "Comprehensive Cardiac Screening",
+    "summary": "Targeted heart evaluation with 2D Echo, TMT stress test, lipid subfractions and cardiologist consult.",
+    "price": 3999,
+    "mrp": 5600,
+    "badge": "Recommended 40+",
+    "includes": [
+      "12-Lead ECG & 2D Echocardiography",
+      "Treadmill Stress Test (TMT)",
+      "Fasting Lipid Profile, Hs-CRP & HbA1c",
+      "Kidney Function & Electrolytes",
+      "Cardiologist Consultation"
+    ],
+    "highlight": false
+  },
+  {
+    "slug": "senior-citizen-care",
+    "name": "Senior Citizen Care Package",
+    "summary": "65-parameter preventive checkup tailored for adults aged 60+ with bone, kidney and cardiac markers.",
+    "price": 2999,
+    "mrp": 4500,
+    "includes": [
+      "Complete Blood Count & Urine Routine",
+      "HbA1c, Lipid, LFT, KFT & Electrolytes",
+      "Calcium, Vitamin B12 & Vitamin D",
+      "ECG & Bone Health Assessment",
+      "Physician & Dietician Consultation"
+    ],
+    "highlight": false
+  },
+  {
+    "slug": "womens-preventive-check",
+    "name": "Women's Wellness Screening",
+    "summary": "Essential metabolic, thyroid, anaemia, bone and preventive screening for women of all ages.",
+    "price": 2699,
+    "mrp": 4100,
+    "includes": [
+      "CBC, Iron Studies & Ferritin",
+      "Thyroid Profile (TSH, FT3, FT4)",
+      "Calcium, Vitamin D & Vitamin B12",
+      "Fasting Glucose, Lipid, LFT & KFT",
+      "Ultrasound Pelvis & Doctor Review"
+    ],
+    "highlight": false
+  }
+]

@@ -1,4 +1,5 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import { postPath, teamPath } from "@/lib/routes";
+import type { Day, Faq, Post, Service, Site, TeamMember } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -93,15 +94,18 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
   };
 }
 
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
+/** Service JSON-LD. */
+export function serviceJsonLd(site: Site, service: Service, options: { path?: string; name?: string } = {}): JsonLdObject {
+  const city = site.contact.address.city;
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: service.title,
+    name: options.name ?? service.title,
+    serviceType: service.title,
     description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
+    url: absoluteUrl(site, options.path ?? `/services/${service.slug}`),
     provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
+    areaServed: { "@type": "City", name: city },
   };
 }
 
@@ -114,5 +118,35 @@ export function faqJsonLd(faqs: Faq[]): JsonLdObject {
       name: f.question,
       acceptedAnswer: { "@type": "Answer", text: f.answer },
     })),
+  };
+}
+
+/** Person JSON-LD for a staff profile. Not emitted for sample (placeholder) people. */
+export function personJsonLd(site: Site, member: TeamMember): JsonLdObject {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: member.name,
+    jobTitle: member.role,
+    ...(member.qualifications ? { hasCredential: member.qualifications } : {}),
+    ...(member.languages.length ? { knowsLanguage: member.languages } : {}),
+    url: absoluteUrl(site, teamPath(member.slug)),
+    worksFor: { "@id": businessId(site) },
+    ...(member.image ? { image: new URL(member.image.src, `${site.url}/`).toString() } : {}),
+  };
+}
+
+/** BlogPosting JSON-LD. Not emitted for sample posts. */
+export function articleJsonLd(site: Site, post: Post, author?: TeamMember): JsonLdObject {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    url: absoluteUrl(site, postPath(post.slug)),
+    ...(post.image ? { image: new URL(post.image.src, `${site.url}/`).toString() } : {}),
+    author: author ? { "@type": "Person", name: author.name, url: absoluteUrl(site, teamPath(author.slug)) } : { "@id": businessId(site) },
+    publisher: { "@id": businessId(site) },
   };
 }

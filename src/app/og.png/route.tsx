@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 import { getSite } from "@/lib/data";
 import { OG_IMAGE_SIZE } from "@/lib/seo/og";
-import { tokens } from "@/theme/tokens";
+import { COLOR_PRESETS } from "@/theme/tokens";
 
 // Prerendered at build time to out/og.png (a real .png file, so every static host
 // serves it as image/png). Referenced by every page via src/lib/seo/metadata.ts.
@@ -10,11 +10,12 @@ export const dynamic = "force-static";
 
 /**
  * Branded 1200x630 social image from site.json (name, tagline, city).
- * Colours come from tokens.og (hex, because the OG renderer does not support oklch()).
+ * Colours come from the active colour preset's `og` (hex, because the OG renderer does not support oklch()).
  * To use a photo instead: delete this folder and put a 1200x630 og.png in /public.
  */
 export async function GET() {
   const site = await getSite();
+  const og = COLOR_PRESETS[site.theme.colorPreset].og;
   return new ImageResponse(
     (
       <div
@@ -25,8 +26,8 @@ export async function GET() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: `linear-gradient(135deg, ${tokens.og.from} 0%, ${tokens.og.to} 100%)`,
-          color: tokens.og.text,
+          background: `linear-gradient(135deg, ${og.from} 0%, ${og.to} 100%)`,
+          color: og.text,
           fontFamily: "sans-serif",
         }}
       >

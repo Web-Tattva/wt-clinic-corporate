@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "search",
+    "title": "1. Choose Department & Doctor",
+    "description": "Browse our 8 clinical departments or filter specialists by qualification, language and availability."
+  },
+  {
+    "icon": "calendar-check",
+    "title": "2. Pick an OPD Slot",
+    "description": "Select your preferred date and 20-minute consultation slot with instant confirmation."
+  },
+  {
+    "icon": "clipboard-check",
+    "title": "3. Smooth Check-In",
+    "description": "Arrive 10 minutes early at the ground-floor OPD desk with your booking reference and prior reports."
+  },
+  {
+    "icon": "file-text",
+    "title": "4. Diagnostics & Follow-Up",
+    "description": "Complete blood tests, imaging or pharmacy prescriptions in-house with digital report access."
+  }
+]

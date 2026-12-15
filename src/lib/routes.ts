@@ -3,7 +3,23 @@
  * to check that nav/footer links point at real pages.
  * When a niche adds a page (e.g. src/app/menu/page.tsx), add "/menu" here.
  */
-export const STATIC_ROUTES = ["/", "/about", "/services", "/gallery", "/faq", "/contact"] as const;
+export const STATIC_ROUTES = [
+  "/",
+  "/services",
+  "/team",
+  "/book",
+  "/pricing",
+  "/gallery",
+  "/reviews",
+  "/blog",
+  "/about",
+  "/faq",
+  "/contact",
+] as const;
+
+export const servicePath = (slug: string) => `/services/${slug}`;
+export const teamPath = (slug: string) => `/team/${slug}`;
+export const postPath = (slug: string) => `/blog/${slug}`;
 
 /**
  * Static export refuses a dynamic route whose generateStaticParams() returns [].

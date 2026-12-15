@@ -9,6 +9,8 @@ type SmartLinkProps = Omit<ComponentProps<"a">, "href"> & {
   href: string;
   /** Screen-reader suffix for links that open a new tab, e.g. ui.externalLinkSuffix. */
   externalLabel?: string;
+  /** next/link prefetch. Pass false for above-the-fold links to heavy pages (keeps TBT low). */
+  prefetch?: boolean;
 };
 
 /**
@@ -17,10 +19,10 @@ type SmartLinkProps = Omit<ComponentProps<"a">, "href"> & {
  * - "https://..." -> new tab with rel="noopener noreferrer"
  * - "#id", "tel:", "mailto:" -> plain <a>
  */
-export function SmartLink({ href, externalLabel, children, ...props }: SmartLinkProps) {
+export function SmartLink({ href, externalLabel, prefetch, children, ...props }: SmartLinkProps) {
   if (href.startsWith("/")) {
     return (
-      <NextLink href={href} {...props}>
+      <NextLink href={href} prefetch={prefetch} {...props}>
         {children}
       </NextLink>
     );

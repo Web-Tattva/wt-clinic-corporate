@@ -1,82 +1,95 @@
 {
-  "url": "https://example.com",
+  "url": "https://sahyadrihospital.example.com",
   "locale": "en-IN",
+  "currency": "INR",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
+    "name": "Sahyadri Multispeciality Hospital",
+    "legalName": "Sahyadri Healthcare & Research Centre Pvt. Ltd.",
+    "tagline": "250-bed NABH-accredited tertiary care in Pune",
+    "description": "Sahyadri Multispeciality Hospital in Deccan Gymkhana, Pune offers 24x7 emergency & ICU care, Cardiology, Orthopaedics, Neurology, Paediatrics, Laparoscopic Surgery and NABL diagnostics.",
+    "category": "hospital",
+    "foundedYear": 2008,
     "priceRange": "₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "whatsappMessage": "Hello {name}, I would like to book an OPD appointment or enquire about a health checkup.",
+    "email": "care@sahyadrihospital.example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
+      "street": "Plot 42, Bhandarkar Road",
+      "locality": "Deccan Gymkhana",
       "city": "Pune",
       "region": "Maharashtra",
-      "postalCode": "411005",
+      "postalCode": "411004",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 18.5158,
+      "lng": 73.8365
     },
+    "timeZone": "Asia/Kolkata",
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "08:00", "closes": "21:00" },
+      { "days": ["Su"], "opens": "09:00", "closes": "14:00" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Emergency, Trauma, ICU, Pharmacy & NABL Lab operate 24x7."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    { "platform": "instagram", "url": "https://instagram.com", "label": "Instagram" },
+    { "platform": "linkedin", "url": "https://linkedin.com", "label": "LinkedIn" },
+    { "platform": "youtube", "url": "https://youtube.com", "label": "YouTube" }
   ],
   "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
+    "channelUrl": "https://youtube.com",
+    "featuredVideoTitle": "Inside Sahyadri Multispeciality Hospital"
   },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
+      { "label": "Departments", "href": "/services" },
+      { "label": "Doctors", "href": "/team" },
+      { "label": "Packages", "href": "/pricing" },
       { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
+      { "label": "About", "href": "/about" },
       { "label": "Contact", "href": "/contact" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Book Appointment", "href": "/book" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "NABH-accredited 250-bed multispeciality hospital in Deccan Gymkhana, Pune with 24x7 emergency, critical care and cashless TPA support.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Hospital",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "Departments", "href": "/services" },
+          { "label": "Find a Doctor", "href": "/team" },
+          { "label": "Health Packages", "href": "/pricing" },
+          { "label": "About Us", "href": "/about" }
+        ]
+      },
+      {
+        "title": "Patients",
+        "links": [
+          { "label": "Book Appointment", "href": "/book" },
+          { "label": "Patient Reviews", "href": "/reviews" },
+          { "label": "Health Articles", "href": "/blog" },
+          { "label": "FAQs", "href": "/faq" }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Sahyadri Multispeciality Hospital",
+    "defaultTitle": "Sahyadri Multispeciality Hospital | NABH Care in Pune",
+    "description": "250-bed NABH-accredited multispeciality hospital in Pune. Book OPD slots across Cardiology, Orthopaedics, Neurology, Paediatrics & NABL diagnostics.",
+    "keywords": [
+      "multispeciality hospital Pune",
+      "NABH hospital Deccan Gymkhana",
+      "cardiology orthopaedic neurology Pune",
+      "book doctor appointment Pune"
+    ],
     "noindex": true
   },
   "compliance": {
@@ -87,167 +100,353 @@
       "refund": true,
       "shipping": false
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-10-01",
+    "jurisdiction": "Pune, Maharashtra",
+    "gstin": "27AABCS1429B1Z5",
+    "grievanceOfficer": {
+      "name": "Dr. Rajesh Kulkarni (Medical Superintendent)",
+      "email": "grievance@sahyadrihospital.example.com"
+    },
+    "resultsPhotos": "toggle",
+    "medicalNotice": "In a medical emergency, call our 24x7 helpline or 108 immediately."
   },
   "features": {
     "lite": false,
     "smoothScroll": false,
+    "emergencyBar": true,
     "whatsappButton": true,
-    "mobileCallBar": true,
-    "themeToggle": true
+    "stickyBook": true,
+    "themeToggle": false
+  },
+  "emergency": {
+    "label": "24x7 Emergency",
+    "message": "Cardiac, Stroke & Trauma ICU · ACLS Ambulance Dispatch",
+    "callLabel": "Call 24x7"
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "navy"
   },
   "demoBadge": {
     "enabled": true,
-    "label": "Demo website by Web Tattva",
-    "href": "https://webtattva.com"
+    "label": "Demo template · Sahyadri Hospital",
+    "href": "https://webtattva.in"
   },
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "certifications": {
+      "title": "Accreditations",
+      "subtitle": "Audited national standards for clinical safety and diagnostics."
+    },
+    "trustBadges": {
+      "eyebrow": "Why patients trust us",
+      "title": "Hospital-grade care under one roof",
+      "subtitle": "24x7 critical care readiness paired with transparent OPD tariffs and cashless TPA support."
+    },
+    "services": {
+      "eyebrow": "Clinical Departments",
+      "title": "Speciality Centres of Excellence",
+      "subtitle": "Consult senior specialists across 8 departments with in-house diagnostics and modular theatres."
+    },
+    "process": {
+      "eyebrow": "OPD Visit Flow",
+      "title": "From booking to consultation in 4 simple steps",
+      "subtitle": "Predictable 20-minute appointment slots designed to respect your time."
+    },
+    "stats": {
+      "eyebrow": "Clinical Track Record",
+      "title": "Trusted by families across Pune since 2008",
+      "subtitle": "Consistent outcomes backed by 250 beds, 48 ICU bays and round-the-clock specialist cover."
+    },
+    "team": {
+      "eyebrow": "Find a Specialist",
+      "title": "Senior Consultants & Department Heads",
+      "subtitle": "Search by doctor name, qualification or filter by department to book your OPD slot."
+    },
+    "clients": {
+      "title": "Empanelled TPAs, Insurers & Government Schemes",
+      "subtitle": "Cashless hospitalisation and day-care surgery approvals coordinated at our ground-floor TPA desk."
+    },
+    "packages": {
+      "eyebrow": "Preventive Care",
+      "title": "Executive & Cardiac Health Checkups",
+      "subtitle": "Same-day NABL lab reports and senior physician review at transparent package prices."
+    },
+    "payments": {
+      "eyebrow": "Billing & Insurance",
+      "title": "Payments & Cashless TPA Desk",
+      "subtitle": "UPI, cards, no-cost surgical EMI and 40+ empanelled health insurers."
+    },
+    "gallery": {
+      "eyebrow": "Infrastructure",
+      "title": "Inside Sahyadri Hospital",
+      "subtitle": "Modular HEPA operation theatres, 48-bed ICU and NABL-certified laboratories."
+    },
+    "results": {
+      "eyebrow": "Clinical Outcomes",
+      "title": "Illustrative Recovery Milestones",
+      "subtitle": "Hidden by default in line with medical advertising guidelines."
+    },
+    "reviews": {
+      "eyebrow": "Patient Feedback",
+      "title": "Experiences from Pune families",
+      "subtitle": "Verified-format sample feedback across inpatient, surgical and OPD visits."
+    },
+    "hours": {
+      "eyebrow": "Visiting & OPD Hours",
+      "title": "OPD Schedule & 24x7 Emergency",
+      "subtitle": "Live OPD status in IST alongside round-the-clock emergency care."
+    },
+    "blog": {
+      "eyebrow": "Patient Education",
+      "title": "Doctor-Reviewed Health Guides",
+      "subtitle": "Practical advice on heart symptoms, joint recovery and preventive screening."
+    },
+    "faq": {
+      "eyebrow": "Patient Helpdesk",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Appointments, cashless TPA admission, fasting prep and report timelines."
+    },
+    "cta": {
+      "title": "Need an OPD slot or second opinion?",
+      "subtitle": "Book online in under a minute or call our appointment desk for same-day guidance.",
+      "primary": { "label": "Book Appointment", "href": "/book" },
+      "secondary": { "label": "Call +91 98765 43210", "href": "tel:+919876543210" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Sahyadri Multispeciality Hospital | NABH Care in Pune",
+        "description": "250-bed NABH-accredited multispeciality hospital in Pune. Book OPD appointments, checkups and 24x7 emergency care."
       },
+      "sections": [
+        "hero",
+        "certifications",
+        "services",
+        "stats",
+        "team",
+        "clients",
+        "reviews",
+        "faq",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "NABH Accredited · 250-Bed Tertiary Care",
+        "title": "Trusted multispeciality care in the heart of Pune.",
+        "subtitle": "Senior consultants across Cardiology, Orthopaedics, Neurology, Paediatrics and Laparoscopic Surgery — backed by 24x7 ICU, NABL diagnostics and cashless TPA.",
+        "primaryCta": { "label": "Book Appointment", "href": "/book" },
+        "secondaryCta": { "label": "Find a Doctor", "href": "/team" },
+        "phoneLabel": "24x7 Emergency & OPD Helpline",
+        "highlights": [
+          "NABH & NABL accredited facility",
+          "40+ cashless TPAs, CGHS & ECHS",
+          "48-bed ICU & modular HEPA OTs",
+          "Same-day digital lab reports"
+        ],
+        "showBookingCard": false,
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
+          "src": "/images/hero-hospital.webp",
+          "alt": "Sahyadri Multispeciality Hospital entrance and emergency wing",
           "width": 1200,
-          "height": 900
+          "height": 795
+        },
+        "badge": {
+          "title": "NABH & NABL Accredited",
+          "detail": "18+ years of clinical trust in Pune"
         }
-      },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
-      },
-      "stats": {
-        "title": "Trusted by our neighbours"
-      },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
       }
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "About Our Hospital",
+        "description": "Learn about Sahyadri Multispeciality Hospital's 18-year clinical heritage, NABH standards, ICU infrastructure and patient-first values."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "About Sahyadri Multispeciality Hospital",
+        "subtitle": "Founded in 2008 in Deccan Gymkhana, Pune to deliver ethical, protocol-driven tertiary care."
       },
+      "sections": ["story", "certifications", "stats", "values", "team", "cta"],
       "story": {
-        "title": "Our story",
+        "title": "Clinical rigour with transparent billing",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Sahyadri Multispeciality Hospital was established in 2008 by a group of senior Pune clinicians who wanted tertiary-level cardiac, orthopaedic and critical care to remain accessible and transparent.",
+          "Today our 250-bed campus houses 48 ICU and NICU beds, 6 modular HEPA-filtered operation theatres, a 24x7 NABL pathology lab and an in-house pharmacy — all coordinated under strict NABH patient safety protocols."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
+          "src": "/images/about-hospital.webp",
+          "alt": "Clean hospital inpatient corridor and nursing station",
           "width": 1200,
-          "height": 900
+          "height": 664
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "Our Standards",
+        "title": "Four pillars of patient safety",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "shield-check",
+            "title": "Evidence-Based Protocols",
+            "description": "Every surgical and ICU pathway follows audited NABH clinical checklists."
+          },
+          {
+            "icon": "indian-rupee",
+            "title": "Written Cost Estimates",
+            "description": "Itemised package estimates before admission with zero hidden consumables."
+          },
+          {
+            "icon": "clock",
+            "title": "Golden-Hour Readiness",
+            "description": "24x7 emergency physicians, cath lab and stroke CT ready within minutes."
+          },
+          {
+            "icon": "hand-heart",
+            "title": "Compassionate Nursing",
+            "description": "Dedicated 1:1 ICU nursing ratios and family counselling every morning."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
       }
     },
     "services": {
       "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
+        "title": "Clinical Departments",
+        "description": "Explore 8 speciality departments at Sahyadri Multispeciality Hospital: Cardiology, Orthopaedics, Neurology, Paediatrics, Surgery & Diagnostics."
       },
       "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
+        "title": "Clinical Departments",
+        "subtitle": "Choose a department to view consultant schedules, OPD fees and book online."
       },
+      "sections": ["services", "process", "payments", "faq", "cta"],
       "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
+        "sections": ["detail", "team", "reviews", "faq", "cta"],
+        "featuresTitle": "Key clinical capabilities",
+        "priceTitle": "OPD Consultation Tariff",
+        "priceNote": "Includes initial clinical evaluation. Diagnostics or procedures are billed separately with prior estimate.",
+        "ctaTitle": "Book an OPD slot in this department",
+        "ctaSubtitle": "Select your preferred consultant and 20-minute slot online.",
+        "staffTitle": "Consultants in this department"
+      }
+    },
+    "team": {
+      "seo": {
+        "title": "Find a Doctor",
+        "description": "Search our senior consultants by department, qualification and language at Sahyadri Multispeciality Hospital, Pune."
+      },
+      "header": {
+        "title": "Find a Doctor",
+        "subtitle": "Filter by clinical department or search by name and speciality to book an OPD slot."
+      },
+      "sections": ["team", "certifications", "cta"],
+      "profile": {
+        "sections": ["profile", "reviews", "cta"],
+        "aboutTitle": "Clinical Background",
+        "scheduleTitle": "OPD Consultation Schedule",
+        "ctaTitle": "Book with this specialist",
+        "ctaSubtitle": "View real-time 20-minute slots in the online booking calendar."
+      }
+    },
+    "book": {
+      "seo": {
+        "title": "Book Appointment",
+        "description": "Book an OPD consultation at Sahyadri Multispeciality Hospital in 5 quick steps."
+      },
+      "header": {
+        "title": "Book an OPD Appointment",
+        "subtitle": "Select your department, consultant, date and 20-minute slot."
+      },
+      "sections": ["booking", "payments", "hours"],
+      "note": "Need to reschedule? Call our OPD desk at least 2 hours before your slot. For emergencies, walk in 24x7."
+    },
+    "pricing": {
+      "seo": {
+        "title": "Health Checkups & OPD Tariffs",
+        "description": "Transparent OPD consultation fees and preventive health checkup packages in Pune."
+      },
+      "header": {
+        "title": "Health Packages & OPD Tariffs",
+        "subtitle": "Published consultation fees and preventive screening packages."
+      },
+      "sections": ["packages", "feeTable", "payments", "clients", "cta"],
+      "feeTable": {
+        "eyebrow": "OPD Tariff Card",
+        "title": "Standard Consultation Fees",
+        "subtitle": "Applicable for first visit and follow-up consultations within 7 days.",
+        "note": "Surgical and inpatient package estimates are issued in writing by our Admission Desk."
       }
     },
     "gallery": {
       "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
+        "title": "Hospital Infrastructure & Outcomes",
+        "description": "Tour our ICU, modular operation theatres, NABL lab and patient wards."
       },
       "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
-      }
+        "title": "Infrastructure & Clinical Outcomes",
+        "subtitle": "Inside our 250-bed Pune campus, plus illustrative recovery milestones."
+      },
+      "sections": ["galleryGrid", "results", "cta"]
+    },
+    "reviews": {
+      "seo": {
+        "title": "Patient Reviews",
+        "description": "Read patient experiences across Cardiology, Orthopaedics, Paediatrics and Diagnostics."
+      },
+      "header": {
+        "title": "Patient Experiences",
+        "subtitle": "Feedback from patients and families treated at our Pune campus."
+      },
+      "sections": ["reviewSummary", "reviewList", "cta"]
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers on OPD booking, 24x7 emergency, cashless TPA, fasting tests and report delivery."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
+        "title": "Frequently Asked Questions",
+        "subtitle": "Everything you need to know before your hospital visit."
+      },
+      "sections": ["faqList", "hours", "cta"]
+    },
+    "blog": {
+      "seo": {
+        "title": "Health Guides & Articles",
+        "description": "Doctor-reviewed articles on heart care, joint replacement recovery, stroke signs and preventive checkups."
+      },
+      "header": {
+        "title": "Health Guides",
+        "subtitle": "Practical, doctor-reviewed articles for patients and caregivers."
+      },
+      "sections": ["postList", "cta"],
+      "post": {
+        "sections": ["postBody", "relatedPosts", "cta"],
+        "relatedTitle": "More health guides"
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact & Location",
+        "description": "Visit Sahyadri Multispeciality Hospital at Bhandarkar Road, Deccan Gymkhana, Pune or call our 24x7 helpline."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Contact & Directions",
+        "subtitle": "Deccan Gymkhana, Pune · 24x7 Emergency & OPD Helpdesk"
       },
+      "sections": ["contactMain", "map", "hours"],
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "eyebrow": "Enquiry Desk",
+        "title": "Send a message",
+        "subtitle": "For surgical estimates, TPA queries or corporate health tie-ups."
       },
       "info": {
+        "eyebrow": "Hospital Desk",
         "title": "Reach us directly"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Campus Location",
+        "title": "Find us in Deccan Gymkhana, Pune",
+        "subtitle": "Basement & valet parking available at Gate 2."
       }
     }
   },
@@ -258,23 +457,23 @@
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle theme",
     "callNow": "Call now",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
+    "whatsappAria": "Message us on WhatsApp",
+    "email": "Email",
     "getDirections": "Get directions",
-    "learnMore": "Learn more",
+    "learnMore": "View department",
     "viewAll": "View all",
-    "backToServices": "All services",
+    "backToServices": "All departments",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
+    "externalLinkSuffix": "(opens in new tab)",
     "contactInfo": {
-      "phone": "Phone",
+      "phone": "24x7 Helpline",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Hospital Address",
+      "hours": "OPD Hours",
       "closed": "Closed"
     },
     "days": {
@@ -286,49 +485,68 @@
       "Sa": "Saturday",
       "Su": "Sunday"
     },
+    "daysShort": {
+      "Mo": "Mon",
+      "Tu": "Tue",
+      "We": "Wed",
+      "Th": "Thu",
+      "Fr": "Fri",
+      "Sa": "Sat",
+      "Su": "Sun"
+    },
+    "openNow": {
+      "open": "OPD Open Now",
+      "closed": "OPD Closed (Emergency 24x7)",
+      "closesAt": "OPD closes at {time}",
+      "opensToday": "OPD opens at {time}",
+      "opensOn": "OPD opens {day} at {time}",
+      "checking": "Checking OPD hours…",
+      "today": "Today"
+    },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load interactive map",
+      "note": "Map tiles load from Google Maps only when you click.",
+      "iframeTitle": "Sahyadri Multispeciality Hospital location map"
     },
     "video": {
       "play": "Play video"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
-      "policyLink": "Privacy policy"
+      "message": "We use essential cookies for site preferences. No third-party ad tracking.",
+      "accept": "Accept",
+      "decline": "Decline",
+      "policyLink": "Privacy Policy"
     },
     "form": {
       "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
-        "email": "Email",
-        "service": "Service",
+        "name": "Patient / Visitor Name",
+        "phone": "Mobile Number",
+        "email": "Email Address",
+        "service": "Department / Service",
         "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
+        "consent": "I consent to the hospital contacting me regarding this enquiry."
       },
       "placeholders": {
-        "name": "Full name",
-        "phone": "+91 98765 43210",
+        "name": "e.g. Rajesh Kulkarni",
+        "phone": "+91 98XXX XXXXX",
         "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "message": "Share symptoms, preferred date or TPA query..."
       },
       "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
+      "selectService": "Select a department",
+      "submit": "Send Enquiry",
       "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "successTitle": "Enquiry received",
+      "successMessage": "Thank you. Our patient coordinator will call you shortly.",
+      "errorMessage": "Something went wrong. Please call our helpline.",
       "errors": {
-        "required": "This field is required.",
-        "invalidEmail": "Please enter a valid email address.",
-        "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "required": "This field is required",
+        "invalidEmail": "Enter a valid email address",
+        "invalidPhone": "Enter a valid 10-digit mobile number",
+        "tooShort": "Please enter a few more characters",
+        "tooLong": "Text is too long",
+        "consent": "Please confirm consent to proceed",
+        "invalidAge": "Enter a valid age between 0 and 120"
       }
     },
     "footer": {
@@ -343,8 +561,141 @@
     "notFound": {
       "code": "404",
       "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
+      "message": "The page you requested may have moved. Browse departments or book an OPD slot below.",
       "cta": "Back to home"
+    },
+    "services": {
+      "duration": "Slot length",
+      "fee": "OPD Fee",
+      "book": "Book OPD",
+      "minutes": "{mins} min"
+    },
+    "team": {
+      "experience": "{years} yrs experience",
+      "experienceLabel": "Experience",
+      "languages": "Languages",
+      "qualifications": "Qualifications",
+      "specialities": "Clinical Focus",
+      "availability": "OPD Hours",
+      "services": "Departments",
+      "book": "Book",
+      "viewProfile": "Profile",
+      "backToTeam": "All doctors",
+      "finder": {
+        "searchPlaceholder": "Search doctor by name, qualification or speciality…",
+        "allDepartments": "All departments",
+        "departmentLabel": "Filter by department",
+        "noResults": "No doctors match your current filter.",
+        "clearFilters": "Clear filters"
+      }
+    },
+    "packages": {
+      "includes": "Tests & consultations included",
+      "book": "Book Package",
+      "save": "Save {amount}",
+      "mrp": "MRP"
+    },
+    "fees": {
+      "service": "Department / Service",
+      "duration": "Duration",
+      "fee": "OPD Tariff"
+    },
+    "payments": {
+      "payment": "Payment Modes",
+      "insurance": "Cashless Insurance & Govt. Schemes"
+    },
+    "gallery": {
+      "all": "All",
+      "filterLabel": "Filter hospital photos",
+      "enlarge": "Enlarge photo"
+    },
+    "results": {
+      "show": "Show illustrative clinical photos",
+      "hide": "Hide clinical photos",
+      "hiddenTitle": "Clinical outcome photos hidden",
+      "hiddenMessage": "In accordance with medical ethics guidelines, before/after recovery photos are hidden until you choose to view them.",
+      "disclaimer": "Sample illustrative images only. Individual clinical outcomes vary."
+    },
+    "slider": {
+      "label": "Drag to compare before and after",
+      "before": "Before",
+      "after": "After"
+    },
+    "reviews": {
+      "average": "Average rating",
+      "basedOn": "Based on {count} sample reviews",
+      "starRow": "{count} stars",
+      "service": "Department"
+    },
+    "blog": {
+      "readMore": "Read article",
+      "readTime": "{mins} min read",
+      "by": "Reviewed by",
+      "published": "Published",
+      "backToBlog": "All health guides",
+      "disclaimer": "Educational health information only — not a substitute for an in-person clinical examination."
+    },
+    "booking": {
+      "steps": ["Department", "Doctor", "Date & Slot", "Patient Details", "Confirm"],
+      "stepOf": "Step {current} of {total}",
+      "next": "Continue",
+      "back": "Back",
+      "submit": "Confirm Appointment",
+      "submitting": "Confirming…",
+      "edit": "Change",
+      "serviceLegend": "Select a clinical department",
+      "staffLegend": "Choose a specialist",
+      "anyStaff": "Any available specialist",
+      "anyStaffHint": "Shows the earliest open OPD slot in this department.",
+      "dateLegend": "Select date",
+      "timeLegend": "Select a time slot",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "closedDay": "OPD Closed",
+      "fullDay": "Full",
+      "noSlots": "No open slots on this date. Try the next day.",
+      "slotsFree": "{count} slots free",
+      "periods": {
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening"
+      },
+      "slotTaken": "{time} (booked)",
+      "labels": {
+        "age": "Patient Age",
+        "patientType": "Visit Type",
+        "reason": "Symptoms / Reason for Visit"
+      },
+      "placeholders": {
+        "age": "e.g. 42",
+        "reason": "Brief note for the consultant (optional)"
+      },
+      "patientTypes": {
+        "new": "New patient",
+        "returning": "Follow-up visit"
+      },
+      "summaryTitle": "Appointment Summary",
+      "summary": {
+        "service": "Department",
+        "staff": "Consultant",
+        "date": "Date",
+        "time": "Time",
+        "duration": "Slot",
+        "fee": "OPD Tariff"
+      },
+      "reviewTitle": "Review & Confirm",
+      "successTitle": "Appointment Confirmed",
+      "successMessage": "Thank you, {name}. Your slot is reserved with {staff} on {date} at {time}. Reference: {reference}.",
+      "referenceLabel": "Booking Reference",
+      "startOver": "Book another appointment",
+      "seeAllTimes": "See all available times",
+      "nextSlot": {
+        "title": "Next Available OPD Slot",
+        "with": "with {staff}",
+        "none": "No slots left today",
+        "book": "Book this slot",
+        "checking": "Checking availability…"
+      }
     }
   }
 }

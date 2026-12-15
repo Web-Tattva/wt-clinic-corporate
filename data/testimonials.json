@@ -1,5 +1,61 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Rajeshwar Kulkarni",
+    "location": "Kothrud, Pune",
+    "quote": "My father was brought to Emergency with chest discomfort at 2 AM. The triage team had an ECG done within 4 minutes and Dr. Deshmukh explained every step calmly. Cashless TPA approval was seamless.",
+    "rating": 5,
+    "service": "cardiology",
+    "staff": "dr-arvind-deshmukh",
+    "date": "Nov 2026",
+    "sample": true
+  },
+  {
+    "name": "Sunita Deshpande",
+    "location": "Deccan Gymkhana, Pune",
+    "quote": "Had my mother's total knee replacement with Dr. Meera Kulkarni. The nursing staff and physiotherapy team had her walking with support the very next day. Transparent billing with no surprises.",
+    "rating": 5,
+    "service": "orthopaedics",
+    "staff": "dr-meera-kulkarni",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Amitabh & Priya Gokhale",
+    "location": "Aundh, Pune",
+    "quote": "Our newborn needed 4 days in the NICU. Dr. Ananya Nair updated us twice daily and the infection-control standards gave us complete peace of mind.",
+    "rating": 5,
+    "service": "paediatrics",
+    "staff": "dr-ananya-nair",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Nikhil Joshi",
+    "location": "Shivajinagar, Pune",
+    "quote": "Booked the Executive Health Checkup online. Fasting blood draw at 7:30 AM, ultrasound and physician review wrapped up before noon, and reports arrived on WhatsApp by evening.",
+    "rating": 5,
+    "service": "diagnostics",
+    "date": "Sep 2026",
+    "sample": true
+  },
+  {
+    "name": "Kavita Mane",
+    "location": "Karve Nagar, Pune",
+    "quote": "Dr. Vikram Patil performed my laparoscopic gallbladder surgery. I was discharged the next morning with clear diet and wound-care instructions.",
+    "rating": 5,
+    "service": "general-surgery",
+    "staff": "dr-vikram-patil",
+    "date": "Sep 2026",
+    "sample": true
+  },
+  {
+    "name": "Prashant Bhosale",
+    "location": "Erandwane, Pune",
+    "quote": "After my ACL surgery, 6 weeks of guided physiotherapy with Dr. Sneha Bhat helped me return to morning runs safely.",
+    "rating": 5,
+    "service": "physiotherapy",
+    "staff": "dr-sneha-bhat",
+    "date": "Aug 2026",
+    "sample": true
+  }
 ]

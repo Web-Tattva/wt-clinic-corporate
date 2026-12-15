@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "recognising-early-heart-warning-signs",
+    "title": "5 Early Cardiac Warning Signs You Should Never Ignore",
+    "excerpt": "Chest heaviness is not the only symptom. Learn when breathlessness, jaw pain or unexplained fatigue warrant an urgent ECG.",
+    "date": "2026-11-12",
+    "author": "dr-arvind-deshmukh",
+    "category": "Cardiology",
+    "readMinutes": 4,
+    "image": {
+      "src": "/images/blog/heart-health.webp",
+      "alt": "Stethoscope and cardiac health notes",
+      "width": 1200,
+      "height": 1800
+    },
+    "body": [
+      { "type": "p", "text": "Many patients wait hours before seeking help because cardiac symptoms do not always feel like sharp chest pain. Early evaluation within the golden hour saves heart muscle." },
+      { "type": "h2", "text": "Symptoms that need immediate triage" },
+      { "type": "ul", "items": [
+        "Pressure, tightness or burning in the centre of the chest lasting more than a few minutes",
+        "Pain radiating to the left arm, jaw, neck or upper back",
+        "Sudden cold sweats, dizziness or shortness of breath at rest",
+        "Unusual indigestion-like discomfort in people with diabetes or hypertension"
+      ]},
+      { "type": "tip", "text": "Never drive yourself during suspected chest pain. Call our 24x7 Emergency Desk or 108 for an ACLS ambulance." }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "preparing-for-knee-replacement-recovery",
+    "title": "What to Expect in the First 6 Weeks After Knee Replacement",
+    "excerpt": "A week-by-week mobility guide from our orthopaedic and physiotherapy teams on walking, pain control and home exercises.",
+    "date": "2026-10-28",
+    "author": "dr-meera-kulkarni",
+    "category": "Orthopaedics",
+    "readMinutes": 5,
+    "image": {
+      "src": "/images/blog/joint-care.webp",
+      "alt": "Physiotherapist guiding knee rehabilitation",
+      "width": 1200,
+      "height": 800
+    },
+    "body": [
+      { "type": "p", "text": "Modern minimally invasive knee replacement allows most patients to stand and take their first supported steps within 24 hours of surgery." },
+      { "type": "h2", "text": "Key milestones" },
+      { "type": "ul", "items": [
+        "Days 1–3: Ankle pumps, bedside standing and short walker-assisted walks",
+        "Weeks 1–2: Supervised bending (flexion) to 90 degrees and ice-pack swelling control",
+        "Weeks 3–6: Transition to a single cane, stair training and stationary cycling"
+      ]},
+      { "type": "tip", "text": "Consistent 20-minute home exercise sets twice a day matter more than intensity." }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "annual-preventive-health-check-checklist",
+    "title": "Annual Health Checkup After 35: Which Tests Actually Matter?",
+    "excerpt": "Skip unnecessary panels and focus on the core metabolic, cardiac, liver and thyroid markers that catch silent risks early.",
+    "date": "2026-10-05",
+    "category": "Preventive Care",
+    "readMinutes": 4,
+    "image": {
+      "src": "/images/blog/annual-checkup.webp",
+      "alt": "NABL pathology technician reviewing blood test samples",
+      "width": 1200,
+      "height": 1680
+    },
+    "body": [
+      { "type": "p", "text": "Lifestyle conditions such as pre-diabetes, dyslipidaemia and fatty liver often show zero symptoms for years. An annual baseline checkup helps your physician spot trends early." },
+      { "type": "h2", "text": "Core markers to include every year" },
+      { "type": "ul", "items": [
+        "HbA1c and fasting glucose for 3-month blood sugar average",
+        "Fasting Lipid Profile, LFT, KFT and CBC",
+        "Thyroid Profile (TSH) and Vitamin D / B12",
+        "Resting 12-lead ECG and blood pressure check"
+      ]}
+    ],
+    "sample": true
+  },
+  {
+    "slug": "golden-hour-stroke-fast-checklist",
+    "title": "Act FAST: Recognising an Acute Stroke Within the Golden Hour",
+    "excerpt": "Every minute counts in an ischaemic stroke. Learn the 4-step FAST check and why CT-ready emergency triage matters.",
+    "date": "2026-09-18",
+    "author": "dr-rohan-joshi",
+    "category": "Neurology",
+    "readMinutes": 3,
+    "image": {
+      "src": "/images/blog/emergency-signs.webp",
+      "alt": "Neurologist consulting with a patient",
+      "width": 1200,
+      "height": 800
+    },
+    "body": [
+      { "type": "p", "text": "Clot-busting thrombolysis works best within 4.5 hours of symptom onset. Knowing the FAST signs helps families reach a stroke-ready hospital immediately." },
+      { "type": "ul", "items": [
+        "F — Face drooping on one side when smiling",
+        "A — Arm weakness or numbness when raising both arms",
+        "S — Speech slurred or difficulty repeating a simple sentence",
+        "T — Time to call Emergency immediately and note the exact time symptoms started"
+      ]}
+    ],
+    "sample": true
+  }
+]

@@ -5,8 +5,9 @@ import { directionsHref, formatAddress, hoursRows, mailtoHref, telHref, whatsapp
 /**
  * Phone, WhatsApp, email, address and opening hours, with one-tap actions.
  * compact: actions only, stacked full-width (for sidebars).
+ * columns: details and hours side by side on large screens (full-width sections).
  */
-export function ContactDetails({ site, compact = false }: { site: Site; compact?: boolean }) {
+export function ContactDetails({ site, compact = false, columns = false }: { site: Site; compact?: boolean; columns?: boolean }) {
   const { ui, contact } = site;
   const rows = hoursRows(site, ui);
 
@@ -38,7 +39,8 @@ export function ContactDetails({ site, compact = false }: { site: Site; compact?
   if (compact) return actions;
 
   return (
-    <div className="grid gap-8">
+    <div className={columns ? "grid gap-8 lg:grid-cols-2 lg:gap-12" : "grid gap-8"}>
+      <div className="grid content-start gap-8">
       {/* dl > div > (dt, dd) only: icons live inside <dt> to keep the list valid. */}
       <dl className="grid gap-5">
         <div className="grid gap-1">
@@ -75,6 +77,7 @@ export function ContactDetails({ site, compact = false }: { site: Site; compact?
       </dl>
 
       {actions}
+      </div>
 
       <div>
         <h3 className="mb-3 flex items-center gap-2 font-heading text-lg font-semibold">

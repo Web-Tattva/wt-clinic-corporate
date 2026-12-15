@@ -70,3 +70,26 @@ export function hoursRows(site: Site, ui: UiStrings): HoursRow[] {
   });
 }
 
+/** Format a number as money in the site currency, e.g. ₹1,499. */
+export function formatMoney(amount: number, site: Pick<Site, "currency" | "locale">): string {
+  return new Intl.NumberFormat(site.locale, {
+    style: "currency",
+    currency: site.currency,
+    maximumFractionDigits: amount % 1 === 0 ? 0 : 2,
+  }).format(amount);
+}
+
+/** "Mon–Sat 09:00–13:30" style summary of a weekly schedule. */
+export function scheduleRows(schedule: { days: Day[]; opens: string; closes: string }[], ui: UiStrings): string[] {
+  return schedule.map((h) => {
+    const days = h.days.length > 2 && isRun(h.days)
+      ? `${ui.daysShort[h.days[0]!]}–${ui.daysShort[h.days[h.days.length - 1]!]}`
+      : h.days.map((d) => ui.daysShort[d]).join(", ");
+    return `${days} ${h.opens}–${h.closes}`;
+  });
+}
+
+function isRun(days: Day[]): boolean {
+  const idx = days.map((d) => DAYS.indexOf(d));
+  return idx.every((v, i) => i === 0 || v === idx[i - 1]! + 1);
+}

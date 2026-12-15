@@ -1,7 +1,39 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "How do I book an OPD appointment with a specialist?",
+    "answer": "Click 'Book Appointment' anywhere on the site, select the clinical department, choose your preferred doctor (or 'Any available'), pick a date and 20-minute slot, and confirm your details. You will receive an instant booking reference.",
+    "services": ["cardiology", "orthopaedics", "neurology", "paediatrics", "general-surgery"]
+  },
+  {
+    "question": "Do I need an appointment for 24x7 Emergency & Trauma care?",
+    "answer": "No. Our Emergency & Trauma wing operates 24x7 for walk-ins and ambulances. For cardiac emergencies, stroke symptoms or trauma, come directly to the Emergency Gate or call our 24x7 helpline shown in the top bar.",
+    "services": ["emergency-care", "cardiology", "neurology"]
+  },
+  {
+    "question": "Which health insurance and TPA partners are empanelled for cashless admission?",
+    "answer": "We are empanelled with 40+ insurers and TPAs including Star Health, HDFC ERGO, ICICI Lombard, Bajaj Allianz, Tata AIG, Niva Bupa, as well as CGHS, ECHS and ESIC. Carry your policy card and Aadhaar/PAN to the ground-floor TPA desk."
+  },
+  {
+    "question": "What should I bring for an OPD consultation?",
+    "answer": "Please arrive 10 minutes before your slot with a valid photo ID, previous prescriptions, recent blood/imaging reports and your current medication list."
+  },
+  {
+    "question": "How early should I come for a fasting health checkup package?",
+    "answer": "Fasting checkups start at 07:00 AM. Maintain 10–12 hours of overnight fasting (plain water is allowed) and avoid morning tea, coffee or exercise before your blood draw.",
+    "services": ["diagnostics"]
+  },
+  {
+    "question": "When are NABL pathology and imaging reports delivered?",
+    "answer": "Routine blood tests are shared digitally on WhatsApp and email the same evening by 06:00 PM. CT, MRI and Echo reports are usually ready within 4–6 hours.",
+    "services": ["diagnostics", "cardiology", "neurology"]
+  },
+  {
+    "question": "Can I get a transparent cost estimate before a planned surgery?",
+    "answer": "Yes. After your consultant's evaluation, our Admission & Billing Desk provides an itemised written estimate covering room category, OT charges, implants/consumables and expected length of stay.",
+    "services": ["orthopaedics", "general-surgery"]
+  },
+  {
+    "question": "Do you offer home blood sample collection in Pune?",
+    "answer": "Yes, our trained phlebotomists cover Deccan, Kothrud, Aundh, Baner, Shivajinagar, Karve Nagar and Camp between 06:30 AM and 10:30 AM."
+  }
 ]

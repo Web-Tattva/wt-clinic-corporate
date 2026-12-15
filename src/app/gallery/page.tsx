@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 
 import { JsonLd } from "@/components/features/json-ld";
-import { Section } from "@/components/primitives";
-import { GalleryGrid } from "@/components/sections/gallery-grid";
 import { PageHeader } from "@/components/sections/page-header";
-import { getGallery, getSite } from "@/lib/data";
+import { SectionList, sharedSections } from "@/components/sections/registry";
+import { getSite } from "@/lib/data";
 import { breadcrumbJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
 
@@ -16,8 +15,9 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata(site, { title: seo.title, description: seo.description, path: PATH });
 }
 
+/** Gallery: every photo with category filters (galleryGrid), then the before/after results behind the compliance toggle. */
 export default async function GalleryPage() {
-  const [site, gallery] = await Promise.all([getSite(), getGallery()]);
+  const [site, shared] = await Promise.all([getSite(), sharedSections({ all: true })]);
   const { ui } = site;
   const page = site.pages.gallery;
   const crumbs = [
@@ -28,9 +28,7 @@ export default async function GalleryPage() {
   return (
     <>
       <PageHeader {...page.header} breadcrumbs={crumbs} breadcrumbLabel={ui.breadcrumb} />
-      <Section>
-        <GalleryGrid items={gallery} closeLabel={ui.close} />
-      </Section>
+      <SectionList order={page.sections} sections={{ ...shared, galleryGrid: shared.gallery }} />
       <JsonLd data={breadcrumbJsonLd(site, crumbs)} />
     </>
   );

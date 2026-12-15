@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 
 import { JsonLd } from "@/components/features/json-ld";
-import { Section } from "@/components/primitives";
 import { PageHeader } from "@/components/sections/page-header";
-import { ServicesGrid } from "@/components/sections/services-grid";
-import { getServices, getSite } from "@/lib/data";
+import { SectionList, sharedSections } from "@/components/sections/registry";
+import { getSite } from "@/lib/data";
 import { breadcrumbJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
 
@@ -17,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function ServicesPage() {
-  const [site, services] = await Promise.all([getSite(), getServices()]);
+  const [site, shared] = await Promise.all([getSite(), sharedSections({ allServices: true })]);
   const { ui } = site;
   const page = site.pages.services;
   const crumbs = [
@@ -28,9 +27,7 @@ export default async function ServicesPage() {
   return (
     <>
       <PageHeader {...page.header} breadcrumbs={crumbs} breadcrumbLabel={ui.breadcrumb} />
-      <Section>
-        <ServicesGrid services={services} learnMoreLabel={ui.learnMore} headingLevel={2} />
-      </Section>
+      <SectionList order={page.sections} sections={shared} />
       <JsonLd data={breadcrumbJsonLd(site, crumbs)} />
     </>
   );

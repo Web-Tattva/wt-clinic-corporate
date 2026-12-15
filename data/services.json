@@ -1,59 +1,216 @@
 [
   {
-    "slug": "consultation",
-    "title": "Consultation",
-    "summary": "A one-to-one session to understand your needs and recommend the right next step.",
+    "slug": "cardiology",
+    "title": "Cardiology & Heart Care",
+    "summary": "Non-invasive cardiac diagnostics, 2D Echo, TMT, coronary angiography and preventive heart clinics.",
     "description": [
-      "Every engagement starts with a clear conversation. We listen, ask the right questions and explain your options in plain language.",
-      "You leave with a written summary and a transparent quote, with no obligation to continue."
+      "Our Department of Cardiology combines 24x7 interventional readiness with structured preventive heart care. From chest pain evaluation and hypertension management to complex angioplasty, every patient receives an evidence-based treatment plan.",
+      "Our dedicated cardiac cath lab, 12-bed CCU and same-day Echo/TMT wing ensure rapid diagnosis without waiting across multiple centres."
     ],
-    "icon": "message",
-    "features": ["30–45 minute session", "Written summary", "Transparent quote"],
-    "price": "From ₹499",
+    "icon": "heart-pulse",
+    "image": {
+      "src": "/images/services/cardiology.webp",
+      "alt": "Stethoscope and cardiac monitoring equipment in the Cardiology department",
+      "width": 1200,
+      "height": 1800
+    },
+    "features": [
+      "ECG, 2D Echo & Stress Test (TMT)",
+      "24x7 Primary Angioplasty & Cath Lab",
+      "Hypertension & Lipid Management Clinic",
+      "Post-Cardiac Surgery Rehabilitation"
+    ],
+    "price": "₹900 OPD consultation",
+    "fee": 900,
+    "durationMins": 20,
+    "bookable": true,
     "featured": true
   },
   {
-    "slug": "standard-service",
-    "title": "Standard service",
-    "summary": "Our most popular service, delivered by trained staff with quality checks at every step.",
+    "slug": "orthopaedics",
+    "title": "Orthopaedics & Joint Care",
+    "summary": "Robotic-assisted knee & hip replacement, sports injury arthroscopy, fracture trauma and spine care.",
     "description": [
-      "Our standard service covers everything most customers need, delivered on schedule by a trained team.",
-      "We follow a simple checklist and share an update when the job is done."
+      "The Orthopaedics & Joint Replacement unit treats acute fractures, ligament tears, osteoarthritis and spinal disc disorders with a conservative-first approach.",
+      "When surgery is indicated, our modular HEPA-filtered operation theatres and dedicated physiotherapy team support faster mobilisation and shorter hospital stays."
     ],
-    "icon": "wrench",
+    "icon": "bone",
     "image": {
-      "src": "/images/placeholder-service.webp",
-      "alt": "Team member at work",
+      "src": "/images/services/orthopaedics.webp",
+      "alt": "Orthopaedic rehabilitation and joint mobility assessment",
       "width": 1200,
       "height": 800
     },
-    "features": ["Trained, verified staff", "Quality checklist", "Completion report"],
-    "price": "From ₹1,499",
+    "features": [
+      "Total Knee & Hip Replacement",
+      "Arthroscopic ACL & Rotator Cuff Repair",
+      "24x7 Fracture & Polytrauma Fixation",
+      "Back Pain & Slip-Disc Clinic"
+    ],
+    "price": "₹800 OPD consultation",
+    "fee": 800,
+    "durationMins": 20,
+    "bookable": true,
     "featured": true
   },
   {
-    "slug": "premium-care",
-    "title": "Premium care",
-    "summary": "Priority scheduling and extended support for customers who want the very best.",
+    "slug": "neurology",
+    "title": "Neurology & Stroke Unit",
+    "summary": "Acute stroke thrombolysis, epilepsy care, migraine clinics, nerve conduction studies and neurosurgery.",
     "description": [
-      "Premium care adds priority time slots, a dedicated coordinator and extended follow-up support.",
-      "Ideal for busy households and businesses that cannot afford delays."
+      "Time-critical brain and spine care led by senior neurologists and neurosurgeons. Our 24x7 Stroke Ready protocol connects emergency triage directly to CT/MRI imaging.",
+      "Outpatient clinics cover chronic migraines, movement disorders, diabetic neuropathy and memory evaluations."
     ],
-    "icon": "sparkles",
-    "features": ["Priority scheduling", "Dedicated coordinator", "Extended follow-up"],
-    "price": "From ₹2,999",
+    "icon": "brain",
+    "image": {
+      "src": "/images/services/neurology.webp",
+      "alt": "Neurology diagnostic imaging and brain scan review",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "24x7 Acute Stroke Thrombolysis",
+      "Video EEG & Nerve Conduction (NCV)",
+      "Migraine & Vertigo Management",
+      "Minimally Invasive Spine Surgery"
+    ],
+    "price": "₹1,000 OPD consultation",
+    "fee": 1000,
+    "durationMins": 20,
+    "bookable": true,
     "featured": true
   },
   {
-    "slug": "annual-plan",
-    "title": "Annual plan",
-    "summary": "Regular scheduled visits all year round at a discounted package price.",
+    "slug": "paediatrics",
+    "title": "Paediatrics & NICU",
+    "summary": "Newborn intensive care, childhood immunisations, growth tracking and acute paediatric medicine.",
     "description": [
-      "Set it and forget it. We schedule regular visits through the year and remind you before each one.",
-      "Annual plans include discounted pricing and priority support."
+      "Comprehensive care for newborns, infants, children and adolescents in a calm, child-friendly outpatient wing.",
+      "Supported by a Level-III Neonatal ICU (NICU) and 24x7 paediatric emergency coverage for high-fever, respiratory or dehydration cases."
     ],
-    "icon": "calendar",
-    "features": ["Scheduled visits", "Reminders before each visit", "Package discount"],
+    "icon": "baby",
+    "image": {
+      "src": "/images/services/paediatrics.webp",
+      "alt": "Paediatrician examining a young child in a bright clinic room",
+      "width": 1200,
+      "height": 801
+    },
+    "features": [
+      "IAP-Recommended Immunisation Clinic",
+      "Level-III NICU & Newborn Screening",
+      "Developmental & Nutrition Counselling",
+      "Paediatric Asthma & Allergy Care"
+    ],
+    "price": "₹700 OPD consultation",
+    "fee": 700,
+    "durationMins": 20,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "general-surgery",
+    "title": "General & Laparoscopic Surgery",
+    "summary": "Keyhole gallbladder, hernia and appendix procedures, day-care surgery and wound care.",
+    "description": [
+      "Minimally invasive laparoscopic and laser surgical procedures designed for minimal post-operative pain and rapid return to work.",
+      "Pre-anaesthesia checkups, transparent package billing and cashless TPA approvals are coordinated by our surgical desk."
+    ],
+    "icon": "stethoscope",
+    "image": {
+      "src": "/images/services/general-surgery.webp",
+      "alt": "Surgical team preparing in a sterile modular operation theatre",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Laparoscopic Cholecystectomy & Hernia",
+      "Day-Care Laser Proctology",
+      "Thyroid & Breast Lump Evaluation",
+      "Dedicated Pre-Anaesthesia Clinic"
+    ],
+    "price": "₹750 OPD consultation",
+    "fee": 750,
+    "durationMins": 20,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "diagnostics",
+    "title": "NABL Diagnostics & Imaging",
+    "summary": "1.5T MRI, 128-slice CT, digital X-ray, ultrasound and 24x7 automated blood pathology.",
+    "description": [
+      "Our NABL-certified diagnostic centre delivers same-day digital reports accessible via WhatsApp and patient portal.",
+      "Walk-in phlebotomy bays and early-morning fasting sample collection run from 07:00 AM daily."
+    ],
+    "icon": "microscope",
+    "image": {
+      "src": "/images/services/diagnostics.webp",
+      "alt": "Clinical pathologist analysing blood samples in the NABL laboratory",
+      "width": 1200,
+      "height": 1680
+    },
+    "features": [
+      "Automated Biochemistry & Haematology",
+      "1.5T MRI, 128-Slice CT & Ultrasound",
+      "Home Blood Sample Collection (Pune)",
+      "Same-Day Digital Reports"
+    ],
+    "price": "₹400 onwards",
+    "fee": 400,
+    "durationMins": 20,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "physiotherapy",
+    "title": "Physiotherapy & Rehabilitation",
+    "summary": "Post-surgical joint rehab, neuro-rehabilitation, sports injury recovery and ergonomic therapy.",
+    "description": [
+      "Evidence-based physical rehabilitation closely coordinated with our orthopaedic and neurology consultants.",
+      "One-on-one 40-minute sessions cover manual therapy, electrotherapy, gait training and home exercise plans."
+    ],
+    "icon": "activity",
+    "image": {
+      "src": "/images/services/physiotherapy.webp",
+      "alt": "Physiotherapist guiding a patient through shoulder rehabilitation",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Post-Knee/Hip Replacement Rehab",
+      "Stroke & Spine Mobility Training",
+      "Sports & Ligament Recovery",
+      "40-Minute Guided Sessions"
+    ],
+    "price": "₹600 per session",
+    "fee": 600,
+    "durationMins": 40,
+    "bookable": true,
+    "featured": false
+  },
+  {
+    "slug": "emergency-care",
+    "title": "24x7 Emergency & Critical Care",
+    "summary": "Round-the-clock trauma triage, ACLS ambulances, 48-bed ICU and rapid resuscitation.",
+    "description": [
+      "Our Emergency & Trauma wing operates 24x7 with senior emergency physicians, triage nurses and direct lift access to the Cath Lab and modular OTs.",
+      "For acute chest pain, breathlessness, stroke symptoms or accidents, call our 24x7 emergency helpline or walk in directly without prior appointment."
+    ],
+    "icon": "siren",
+    "image": {
+      "src": "/images/services/emergency-care.webp",
+      "alt": "Hospital emergency entrance and ambulance bay",
+      "width": 1200,
+      "height": 795
+    },
+    "features": [
+      "24x7 ACLS Cardiac & Trauma Ambulances",
+      "Dedicated Triage & Resuscitation Bays",
+      "48-Bed Medical & Surgical ICU",
+      "On-Call Specialists Round the Clock"
+    ],
+    "price": "Walk-in / Emergency 24x7",
+    "bookable": false,
     "featured": false
   }
 ]

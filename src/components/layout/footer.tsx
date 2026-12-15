@@ -9,17 +9,17 @@ type FooterProps = {
   legalPages: Pick<LegalPage, "slug" | "title">[];
 };
 
-const linkClass = "text-sm text-muted-foreground transition-colors hover:text-foreground";
+const linkClass = "text-sm text-band-muted transition-colors hover:text-band-foreground";
 
 export function Footer({ site, legalPages }: FooterProps) {
-  const { ui, footer, contact, social } = site;
+  const { ui, footer, contact, social, compliance } = site;
 
   return (
-    <footer className="border-t bg-surface">
-      <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+    <footer className="bg-band text-band-foreground">
+      <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_repeat(4,1fr)] lg:gap-8">
         <div className="flex flex-col gap-4">
           <SiteLogo site={site} homeLabel={ui.home} />
-          <p className="text-sm text-muted-foreground">{footer.about}</p>
+          <p className="text-sm text-band-muted">{footer.about}</p>
           {social.length > 0 ? (
             <div>
               <p className="sr-only">{ui.footer.followUs}</p>
@@ -30,7 +30,7 @@ export function Footer({ site, legalPages }: FooterProps) {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex size-10 items-center justify-center rounded-full border bg-background text-muted-foreground transition-colors hover:text-foreground"
+                      className="inline-flex size-10 items-center justify-center rounded-full border border-band-foreground/20 text-band-muted transition-colors hover:text-band-foreground"
                       aria-label={`${item.label} ${ui.externalLinkSuffix}`}
                     >
                       <BrandIcon name={item.platform} className="size-4" />
@@ -72,7 +72,7 @@ export function Footer({ site, legalPages }: FooterProps) {
                 {contact.email}
               </a>
             </li>
-            <li className="inline-flex gap-2 text-muted-foreground">
+            <li className="inline-flex gap-2 text-band-muted">
               <Icon name="map-pin" className="size-4 translate-y-0.5" />
               <address className="not-italic">{formatAddress(site)}</address>
             </li>
@@ -95,10 +95,13 @@ export function Footer({ site, legalPages }: FooterProps) {
         ) : null}
       </Container>
 
-      <div className="border-t">
-        <Container className="flex flex-col gap-2 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+      <div className="border-t border-band-foreground/15">
+        <Container className="flex flex-col gap-2 py-6 text-xs text-band-muted sm:flex-row sm:items-center sm:justify-between">
           <p>{copyrightText(site)}</p>
-          {site.compliance.gstin ? <p>{ui.footer.gstin}: {site.compliance.gstin}</p> : null}
+          <div className="flex flex-wrap gap-x-6 gap-y-1">
+            {compliance.medicalNotice ? <p>{compliance.medicalNotice}</p> : null}
+            {compliance.gstin ? <p>{ui.footer.gstin}: {compliance.gstin}</p> : null}
+          </div>
         </Container>
       </div>
     </footer>

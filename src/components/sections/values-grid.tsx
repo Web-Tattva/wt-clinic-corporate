@@ -6,8 +6,8 @@ type Value = { icon: IconName; title: string; description: string };
 export function ValuesGrid({ items }: { items: Value[] }) {
   return (
     <Grid cols={3}>
-      {items.map((item, i) => (
-        <Reveal key={item.title} delay={i * 0.06} className="flex flex-col items-center gap-3 text-center">
+      {items.map((item) => (
+        <Reveal key={item.title} className="flex flex-col items-center gap-3 text-center">
           <span className="flex size-14 items-center justify-center rounded-full bg-accent text-primary">
             <Icon name={item.icon} className="size-7" />
           </span>

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Star Health TPA",
+    "sector": "Cashless Insurance",
+    "icon": "shield-check",
+    "sample": true
+  },
+  {
+    "name": "HDFC ERGO",
+    "sector": "Health Insurance",
+    "icon": "landmark",
+    "sample": true
+  },
+  {
+    "name": "ICICI Lombard",
+    "sector": "Cashless Network",
+    "icon": "handshake",
+    "sample": true
+  },
+  {
+    "name": "CGHS & ECHS",
+    "sector": "Govt. Empanelled",
+    "icon": "building",
+    "sample": true
+  },
+  {
+    "name": "Bajaj Allianz",
+    "sector": "Cashless Claims",
+    "icon": "shield",
+    "sample": true
+  },
+  {
+    "name": "Tata AIG",
+    "sector": "Corporate Health",
+    "icon": "briefcase",
+    "sample": true
+  }
+]

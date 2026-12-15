@@ -1,5 +1,158 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "slug": "dr-arvind-deshmukh",
+    "name": "Dr. Arvind Deshmukh",
+    "role": "Chief Interventional Cardiologist",
+    "qualifications": "MD (Med), DM (Cardiology), FACC",
+    "experienceYears": 19,
+    "specialities": ["Coronary Angioplasty", "Heart Failure", "Preventive Cardiology"],
+    "languages": ["English", "Marathi", "Hindi"],
+    "bio": "Leads the Cardiac Sciences wing with over 6,000 interventional procedures and a focus on early risk screening.",
+    "about": [
+      "Dr. Arvind Deshmukh heads the Department of Cardiology at Sahyadri Multispeciality Hospital. After completing his DM in Cardiology from KEM Hospital Mumbai, he trained in complex coronary interventions.",
+      "He runs daily morning and evening OPD clinics for chest pain evaluation, hypertension, pacemaker follow-ups and preventive heart checkups."
+    ],
+    "image": {
+      "src": "/images/team/doctor-1.webp",
+      "alt": "Portrait of Dr. Arvind Deshmukh, Chief Interventional Cardiologist",
+      "width": 1200,
+      "height": 1800
+    },
+    "services": ["cardiology"],
+    "schedule": [
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "09:00", "closes": "13:00" },
+      { "days": ["Mo", "We", "Fr"], "opens": "17:00", "closes": "20:00" }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "dr-meera-kulkarni",
+    "name": "Dr. Meera Kulkarni",
+    "role": "Senior Orthopaedic & Joint Surgeon",
+    "qualifications": "MS (Ortho), DNB, Fellowship in Joint Replacement",
+    "experienceYears": 15,
+    "specialities": ["Knee Replacement", "Sports Arthroscopy", "Trauma Care"],
+    "languages": ["English", "Marathi", "Hindi"],
+    "bio": "Specialises in minimally invasive knee and hip replacement as well as sports ligament reconstruction.",
+    "about": [
+      "Dr. Meera Kulkarni brings 15 years of surgical experience in joint preservation, arthroscopy and robotic-assisted knee replacement.",
+      "She works closely with our physiotherapy team to help patients walk within 24 hours of joint surgery."
+    ],
+    "image": {
+      "src": "/images/team/doctor-2.webp",
+      "alt": "Portrait of Dr. Meera Kulkarni, Senior Orthopaedic Surgeon",
+      "width": 1200,
+      "height": 1800
+    },
+    "services": ["orthopaedics"],
+    "schedule": [
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "10:00", "closes": "14:00" },
+      { "days": ["Tu", "Th", "Sa"], "opens": "17:00", "closes": "19:30" }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "dr-rohan-joshi",
+    "name": "Dr. Rohan Joshi",
+    "role": "Consultant Neurologist & Stroke Specialist",
+    "qualifications": "MD (Medicine), DM (Neurology)",
+    "experienceYears": 12,
+    "specialities": ["Acute Stroke", "Epilepsy", "Migraine & Neuropathy"],
+    "languages": ["English", "Marathi", "Hindi", "Gujarati"],
+    "bio": "Heads the 24x7 Stroke Unit and manages complex headache, seizure and nerve disorders.",
+    "about": [
+      "Dr. Rohan Joshi leads our Stroke Ready neurology programme, ensuring rapid thrombolysis and neuro-rehabilitation for stroke patients in Pune.",
+      "His outpatient practice covers chronic migraines, Parkinson's disease, vertigo and diabetic neuropathy."
+    ],
+    "image": {
+      "src": "/images/team/doctor-3.webp",
+      "alt": "Portrait of Dr. Rohan Joshi, Consultant Neurologist",
+      "width": 1200,
+      "height": 1800
+    },
+    "services": ["neurology"],
+    "schedule": [
+      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "13:30" },
+      { "days": ["Mo", "Th"], "opens": "16:30", "closes": "19:30" }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "dr-ananya-nair",
+    "name": "Dr. Ananya Nair",
+    "role": "Head of Paediatrics & NICU",
+    "qualifications": "MD (Paediatrics), Fellowship in Neonatology",
+    "experienceYears": 14,
+    "specialities": ["Newborn Care", "Immunisation", "Paediatric Asthma"],
+    "languages": ["English", "Hindi", "Malayalam", "Marathi"],
+    "bio": "Cares for newborns, infants and children with a gentle, parent-reassuring clinical approach.",
+    "about": [
+      "Dr. Ananya Nair directs our Level-III NICU and daily paediatric outpatient department.",
+      "Parents appreciate her unhurried consultations covering childhood vaccinations, nutrition, fever triage and respiratory care."
+    ],
+    "image": {
+      "src": "/images/team/doctor-4.webp",
+      "alt": "Portrait of Dr. Ananya Nair, Head of Paediatrics",
+      "width": 1200,
+      "height": 1800
+    },
+    "services": ["paediatrics"],
+    "schedule": [
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "09:00", "closes": "13:00" },
+      { "days": ["Tu", "Th", "Fr"], "opens": "17:00", "closes": "20:00" }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "dr-vikram-patil",
+    "name": "Dr. Vikram Patil",
+    "role": "Senior Laparoscopic & General Surgeon",
+    "qualifications": "MS (General Surgery), FMAS, FIAGES",
+    "experienceYears": 16,
+    "specialities": ["Laparoscopic Surgery", "Hernia & Gallbladder", "Day-Care Laser"],
+    "languages": ["English", "Marathi", "Hindi"],
+    "bio": "Performs minimally invasive abdominal, hernia and day-care laser surgeries with fast recovery protocols.",
+    "about": [
+      "Dr. Vikram Patil has over 16 years of surgical experience in advanced laparoscopy and day-care procedures.",
+      "He counsels patients clearly on surgical options, expected hospital stay and transparent package estimates."
+    ],
+    "image": {
+      "src": "/images/team/doctor-5.webp",
+      "alt": "Portrait of Dr. Vikram Patil, Senior Laparoscopic Surgeon",
+      "width": 1200,
+      "height": 800
+    },
+    "services": ["general-surgery"],
+    "schedule": [
+      { "days": ["Mo", "We", "Fr", "Sa"], "opens": "10:00", "closes": "14:00" },
+      { "days": ["Mo", "We", "Fr"], "opens": "17:30", "closes": "20:00" }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "dr-sneha-bhat",
+    "name": "Dr. Sneha Bhat",
+    "role": "Chief Physiotherapist & Rehab Lead",
+    "qualifications": "MPT (Musculoskeletal & Sports), MIAP",
+    "experienceYears": 11,
+    "specialities": ["Post-Op Joint Rehab", "Spine Therapy", "Neuro Rehabilitation"],
+    "languages": ["English", "Hindi", "Marathi", "Kannada"],
+    "bio": "Designs structured 40-minute rehabilitation programmes for post-surgical, sports and spine patients.",
+    "about": [
+      "Dr. Sneha Bhat leads the Inpatient and Outpatient Physiotherapy & Rehabilitation department.",
+      "She coordinates directly with orthopaedic and neurology consultants to track mobility milestones."
+    ],
+    "image": {
+      "src": "/images/team/doctor-6.webp",
+      "alt": "Portrait of Dr. Sneha Bhat, Chief Physiotherapist",
+      "width": 1200,
+      "height": 800
+    },
+    "services": ["physiotherapy", "diagnostics"],
+    "schedule": [
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "08:30", "closes": "13:30" },
+      { "days": ["Mo", "Tu", "Th", "Fr"], "opens": "15:30", "closes": "19:30" }
+    ],
+    "sample": true
+  }
 ]

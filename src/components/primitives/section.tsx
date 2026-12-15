@@ -8,7 +8,7 @@ type SectionProps = ComponentProps<"section"> & {
   /** Vertical rhythm from tokens.spacing.section / sectionSm. */
   size?: "default" | "sm" | "none";
   /** Background tone. */
-  tone?: "default" | "surface" | "primary";
+  tone?: "default" | "surface" | "primary" | "band";
   /** Wrap children in a <Container>. Default true. */
   contained?: boolean;
   containerSize?: "default" | "narrow";
@@ -30,6 +30,7 @@ export function Section({
         size === "sm" && "py-section-sm",
         tone === "surface" && "bg-surface",
         tone === "primary" && "bg-primary text-primary-foreground",
+        tone === "band" && "bg-band text-band-foreground",
         className,
       )}
       {...props}

@@ -5,14 +5,16 @@ import type { Testimonial } from "@/lib/schema";
 type TestimonialsProps = {
   testimonials: Testimonial[];
   sampleLabel: string;
+  /** service slug -> name, to show which job a review is about. */
+  serviceNames?: Record<string, string>;
 };
 
 /** Testimonial cards. Items with sample: true show a visible "Sample" badge. */
-export function Testimonials({ testimonials, sampleLabel }: TestimonialsProps) {
+export function Testimonials({ testimonials, sampleLabel, serviceNames }: TestimonialsProps) {
   return (
     <Grid cols={3}>
       {testimonials.map((t, i) => (
-        <Reveal key={`${t.name}-${i}`} delay={i * 0.06} className="h-full">
+        <Reveal key={`${t.name}-${i}`} className="h-full">
           <Card className="h-full gap-4 p-6">
             <figure className="flex h-full flex-col gap-4">
               <div className="flex items-center justify-between gap-2">
@@ -27,6 +29,10 @@ export function Testimonials({ testimonials, sampleLabel }: TestimonialsProps) {
               <figcaption className="text-sm">
                 <span className="font-semibold">{t.name}</span>
                 {t.location ? <span className="text-muted-foreground"> · {t.location}</span> : null}
+                {t.date ? <span className="text-muted-foreground"> · {t.date}</span> : null}
+                {t.service && serviceNames?.[t.service] ? (
+                  <span className="mt-1 block text-xs text-highlight">{serviceNames[t.service]}</span>
+                ) : null}
               </figcaption>
             </figure>
           </Card>

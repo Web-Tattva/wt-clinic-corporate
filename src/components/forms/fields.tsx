@@ -105,7 +105,9 @@ function messageFor(code: string | undefined, messages: Record<string, string>) 
 }
 
 type TextFieldProps<T extends FieldValues> = BaseFieldProps<T> & {
-  type?: "text" | "email" | "tel" | "url" | "number";
+  type?: "text" | "email" | "tel" | "url" | "number" | "date";
+  /** Minimum value (e.g. today's date for type="date"). */
+  min?: string;
   autoComplete?: string;
   inputMode?: "text" | "email" | "tel" | "url" | "numeric";
   placeholder?: string;
@@ -123,6 +125,7 @@ export function TextField<T extends FieldValues>({
   autoComplete,
   inputMode,
   placeholder,
+  min,
 }: TextFieldProps<T>) {
   const id = useId();
   const { field, fieldState } = useController({ control, name });
@@ -142,6 +145,7 @@ export function TextField<T extends FieldValues>({
         autoComplete={autoComplete}
         inputMode={inputMode}
         placeholder={placeholder}
+        min={min}
         className="h-11"
         {...fieldA11y(id, !!error, !!description)}
         {...field}
