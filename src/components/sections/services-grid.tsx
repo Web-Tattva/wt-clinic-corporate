@@ -23,18 +23,21 @@ export function ServicesGrid({ services, learnMoreLabel, minutesLabel, headingLe
     <Grid cols={3}>
       {services.map((service) => (
         <Reveal key={service.slug} className="h-full">
-          <Card className="group relative h-full gap-0 overflow-hidden p-0 transition-shadow hover:shadow-lg">
+          <Card className="group relative h-full gap-0 overflow-hidden p-0 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-lg">
             {showImages && service.image ? (
-              <Image image={service.image} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="aspect-[16/9] h-auto w-full object-cover" />
+              <Image image={service.image} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="aspect-[16/9] h-auto w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
             ) : null}
             <div className="flex flex-1 flex-col gap-3 p-6">
               {!(showImages && service.image) ? (
-                <span className="flex size-12 items-center justify-center rounded-lg bg-accent text-primary">
+                <span className="flex size-12 items-center justify-center rounded-lg bg-accent text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                   <Icon name={service.icon} className="size-6" />
                 </span>
               ) : null}
               <Title className="font-heading text-lg font-semibold">
-                <Link href={hrefFor(service.slug)} className="after:absolute after:inset-0 after:rounded-xl">
+                <Link
+                  href={hrefFor(service.slug)}
+                  className="rounded-sm after:absolute after:inset-0 after:rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                >
                   {service.title}
                 </Link>
               </Title>
